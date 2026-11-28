@@ -55,9 +55,9 @@ decisions:
     - title: "Recording had to capture the whiteboard, not just the faces"
       text: "Recordings were for students to revise and for us to settle disagreements fairly. The standard recording tool kept only 7 of our 25 whiteboard annotation types, which made it useless for both. That requirement drove us to build our own."
     - title: "Let visitors see a real lesson"
-      text: "I came up with Experience It. Any visitor to our website, from search or an ad, could click a button and, if a lesson was live, join the classroom anonymously to watch it. No demo video could show the classroom as well as a real lesson. It was hard to build, but it made the product easier to understand, so we built it and launched it."
+      text: "I came up with Experience It. Any visitor to our website, from search or an ad, could click a button and, if a group course was running live, join the classroom anonymously to watch it. No demo video could show the classroom as well as a real lesson. It was hard to build, but it made the product easier to understand, so we built it and launched it."
     - title: "Private lessons stay private"
-      text: "When a user pointed out that nobody wants a stranger appearing in a private session, I asked for Experience It to be limited to public courses."
+      text: "I designed Experience It for group courses only. When a user pointed out that a private session could still be reached, I had it locked to public group courses, because nobody wants a stranger appearing in a private lesson."
     - title: "Try, measure, change course"
       text: "Recording took three failed approaches before the fourth worked. Each one was tested properly and dropped for a clear reason: missing annotations, a missing shared screen, then too much strain on the tutor's computer."
 extra:
