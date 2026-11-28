@@ -6,15 +6,15 @@
   "cv": "",
   "hero": {
     "style": "dark",
-    "label": "Solo founder & former CEO, LessonWise (now Alucea)",
-    "headline": "For seven years, as a solo founder, I built a subscription AI tutoring platform from the ground up.",
+    "label": "Founder & former CEO, LessonWise (now Alucea)",
+    "headline": "For seven years, I ran LessonWise on my own, building a subscription AI tutoring platform from the ground up.",
     "intro": "I came up with LessonWise, founded it and took it through three pivots to BrightPath: a tutoring service where AI analyses every lesson and a person signs it off. BrightPath is live today and still serves families. This site shows who I am, how I work and what I learned on the way.",
     "skills": "Product · Operations · Fundraising · Engineering"
   },
   "facts": [
     {
       "value": "7 years",
-      "label": "as solo founder and CEO"
+      "label": "as founder and CEO, running it on my own"
     },
     {
       "value": "5,000+",
@@ -35,7 +35,7 @@
   ],
   "journey": {
     "heading": "Engineer, tutor, founder.",
-    "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and spent seven years as a solo founder, about three of them without a salary, taking a company through every stage: the idea, the launch, three pivots, fundraising, growth and handover.",
+    "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and spent seven years running a company on my own, about three of them without a salary, taking a company through every stage: the idea, the launch, three pivots, fundraising, growth and handover.",
     "items": [
       {
         "when": "2009 – 2013 · Germany",
