@@ -96,23 +96,30 @@ h3 { font-size: 23px; line-height: 1.18; font-weight: 600; color: var(--ink); }
 /* The route drawing */
 .route { margin-top: 72px; }
 .route-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.route svg { display: block; width: 100%; min-width: 860px; height: auto; font-family: var(--cond); }
-.route-dim line, .route-dim .arrow { stroke: var(--ink); stroke-width: 1.2; fill: var(--ink); }
+.route svg { display: block; width: 100%; min-width: 900px; height: auto; font-family: var(--cond); }
+.route-dim line, .route-dim .arrow { stroke: var(--ink); stroke-width: 2; fill: var(--ink); }
+.route-dim .ext { stroke-width: 1; stroke-dasharray: 4 4; }
 .route-dim .dim-bg { fill: var(--film); }
-.route-dim text { font-size: 17px; font-weight: 600; fill: var(--ink); }
-.route-axis line { stroke: var(--graphite); stroke-width: 1; }
-.route-axis text { font-size: 15px; font-weight: 500; fill: var(--muted); }
-.route-line { fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round;
+.route-dim text { font-size: 21px; font-weight: 700; fill: var(--ink); letter-spacing: .01em; }
+.route-axis line { stroke: var(--ink); stroke-width: 2; }
+.route-axis text { font-size: 18px; font-weight: 600; fill: var(--ink); }
+.route-halo { fill: none; stroke: var(--film); stroke-width: 16; stroke-linejoin: round; stroke-linecap: round; }
+.route-line { fill: none; stroke: var(--ink); stroke-width: 6; stroke-linejoin: round; stroke-linecap: round;
   stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.7s cubic-bezier(.6,.05,.25,1) .25s forwards; }
-.callout circle { fill: var(--film); stroke: var(--ink); stroke-width: 2; }
-.callout.pivot circle { fill: var(--pen); stroke: var(--pen); }
-.callout.end circle { fill: var(--ink); }
-.callout line { stroke: var(--pen); stroke-width: 1; }
-.callout text { font-family: var(--serif); font-style: italic; font-size: 16px; fill: var(--pen); }
-.callout { opacity: 0; animation: appear .4s ease-out forwards; animation-delay: calc(var(--d) + .6s); }
+.node circle { fill: var(--film); stroke: var(--ink); stroke-width: 3.5; }
+.node.pivot circle { fill: var(--pen); stroke: var(--film); stroke-width: 4; }
+.node.end circle { fill: var(--ink); }
+.node text { font-size: 17px; font-weight: 700; fill: #fff; }
+.tag rect { fill: var(--ink); }
+.tag.pivot rect { fill: var(--pen); }
+.tag .leader { stroke: var(--ink); stroke-width: 2; }
+.tag.pivot .leader { stroke: var(--pen); }
+.tag .t1 { font-size: 18px; font-weight: 700; fill: #fff; }
+.tag .t2 { font-size: 15px; font-weight: 500; fill: rgba(255,255,255,.86); }
+.tag { opacity: 0; animation: appear .35s ease-out forwards; animation-delay: calc(var(--d) + .5s); }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes appear { to { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .route-line { animation: none; stroke-dashoffset: 0; } .callout { animation: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .route-line { animation: none; stroke-dashoffset: 0; } .tag { animation: none; opacity: 1; } }
 .swipe { display: none; }
 .route figcaption { font-size: 15px; font-style: italic; color: var(--muted); margin-top: 6px; }
 
