@@ -35,7 +35,7 @@
   ],
   "journey": {
     "heading": "Engineer, tutor, founder.",
-    "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and spent seven years as a solo founder, taking a company through every stage: the idea, the launch, three pivots, fundraising, growth and handover.",
+    "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and spent seven years as a solo founder, about three of them without a salary, taking a company through every stage: the idea, the launch, three pivots, fundraising, growth and handover.",
     "items": [
       {
         "when": "2009 – 2013 · Germany",
@@ -65,7 +65,7 @@
         "when": "2023 · Pivot 2",
         "kind": "pivot",
         "title": "One-to-one first",
-        "text": "Narrowed the offer to one-to-one tuition to build a base of families who trusted us before going wider. In parallel I applied for an Innovate UK Smart grant, and taught free 90-minute GCSE maths masterclasses myself every week from mid-August through September, promoted through a council careers service, community groups and education charities."
+        "text": "Narrowed the offer to one-to-one tuition to build a base of families who trusted us before going wider. In parallel I applied for an Innovate UK Smart grant, and taught free 90-minute GCSE maths masterclasses myself every week from mid-August through September, promoted through a council careers service, community groups and education charities. That year I also steered the company through a difficult shareholder decision that secured the investment it needed to keep going."
       },
       {
         "when": "2024 · Rebuilding",
@@ -83,7 +83,7 @@
         "when": "2026 · Shipped and handed over",
         "kind": "end",
         "title": "BrightPath live with paying families",
-        "text": "BrightPath was live with paying families, and I moved our tutors onto it myself, inviting each one to an onboarding session. A multinational company signed a 12-month staff training plan with us. In September 2026 I handed the company to a new leadership team. It continues today as Alucea."
+        "text": "BrightPath was live with paying families, and I moved our tutors onto it myself, inviting each one to an onboarding session. When the new platform fell behind, I had to reduce the team. I did it carefully, by the book and with respect for each person, then brought in a new engineering partner and led the work to finish the platform. A multinational company signed a 12-month staff training plan with us. In September 2026 I handed the company to a new leadership team. It continues today as Alucea."
       }
     ]
   },
@@ -180,7 +180,7 @@
     ]
   },
   "lessons": {
-    "heading": "Six things I would tell my 2019 self.",
+    "heading": "Seven things I would tell my 2019 self.",
     "items": [
       {
         "title": "Ship the simple version first.",
@@ -205,6 +205,10 @@
       {
         "title": "No company is worth your health.",
         "text": "Years without a real break left me tired, reactive and a worse leader. I now treat rest, and knowing when to change course, as part of the job."
+      },
+      {
+        "title": "Hard decisions are part of the job.",
+        "text": "The hardest calls I made, a split shareholder vote and reducing the team, were also the ones that kept the company going. I made them on the facts, by the book and face to face, and I would make them sooner next time."
       }
     ]
   },
