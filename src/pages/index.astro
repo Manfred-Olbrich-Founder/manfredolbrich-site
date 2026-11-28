@@ -6,13 +6,24 @@ import site from '../data/site.json';
 const studies = (await getCollection('case-studies')).sort((a, b) => a.data.order - b.data.order);
 const cvHref = site.cv || `mailto:${site.email}?subject=CV%20request`;
 const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
+const X = (y: number) => 44 + (y - 2019) * 132;
+const years = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+const pts = [
+  { t: 2019.95, y: 200, label: 'Founded', dx: -10, dy: 34 },
+  { t: 2021.5, y: 200 },
+  { t: 2021.9, y: 200, label: 'Pivot 1: we find the students', dx: 26, dy: 38, kind: 'pivot' },
+  { t: 2023.05, y: 112, label: 'Pivot 2: one-to-one first', dx: -24, dy: -42, kind: 'pivot' },
+  { t: 2024.05, y: 172, label: 'A team of one again', dx: 20, dy: -40 },
+  { t: 2025.05, y: 160, label: 'Pivot 3: managed tutoring with AI', dx: -20, dy: 48, kind: 'pivot' },
+  { t: 2026.72, y: 74, label: 'BrightPath live, handed over', dx: -26, dy: 0, kind: 'end' },
+];
 ---
 
 <Base
   title="Manfred Olbrich — founder, AI product and deployment"
   description="Engineer turned founder. Seven years building an AI tutoring company, told through four case studies."
 >
-  <header class={`site-header ${site.hero.style === 'dark' ? 'dark' : ''}`}>
+  <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/">{site.name}</a>
       <nav class="site-nav" aria-label="Main">
@@ -21,52 +32,91 @@ const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
         <a href="#breadth">Breadth</a>
         <a href="#how">How I work</a>
         <a href="#now">Now</a>
-        <a class="btn dark" href="#contact">Get in touch</a>
+        <a class="nav-cta" href="#contact">Get in touch</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class={`hero ${site.hero.style || 'light'}`} id="top">
-      <div class="wrap">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
         <div class="hero-text">
-          <div class="label">{site.hero.label}</div>
-          {site.hero.skills && <div class="skills">{site.hero.skills}</div>}
+          <p class="role">{site.hero.label}</p>
           <h1>{site.hero.headline}</h1>
           <p class="intro">{site.hero.intro}</p>
+          {site.hero.skills && (
+            <ul class="skills" aria-label="Skills">
+              {site.hero.skills.split(' · ').map((s) => <li>{s}</li>)}
+            </ul>
+          )}
           <div class="btn-row">
             <a class="btn primary" href="#work">See the case studies</a>
             <a class="btn outline" href={cvHref}>{cvLabel}</a>
           </div>
         </div>
-        <div class="hero-photo">
+        <figure class="hero-photo">
           <img src="/portrait.jpg" alt="Portrait of Manfred Olbrich" width="587" height="612" />
-        </div>
+        </figure>
       </div>
-    </section>
 
-    <section class="facts" aria-label="Key facts">
       <div class="wrap">
-        {site.facts.map((f) => (
-          <div class="fact">
-            <div class="value">{f.value}</div>
-            <div class="caption">{f.label}</div>
+        <figure class="route" aria-labelledby="route-cap">
+          <div class="route-scroll">
+            <svg viewBox="0 0 1100 290" role="img" aria-labelledby="route-title">
+              <title id="route-title">A line drawn from December 2019 to September 2026, bending at each of three pivots.</title>
+              <g class="route-dim">
+                <line x1={X(2019.95)} y1="34" x2={X(2026.72)} y2="34" />
+                <line x1={X(2019.95)} y1="22" x2={X(2019.95)} y2="46" />
+                <line x1={X(2026.72)} y1="22" x2={X(2026.72)} y2="46" />
+                <path d={`M${X(2019.95)} 34 l12 -5 v10 z M${X(2026.72)} 34 l-12 -5 v10 z`} class="arrow" />
+                <rect x={(X(2019.95)+X(2026.72))/2 - 150} y="22" width="300" height="24" class="dim-bg" />
+                <text x={(X(2019.95)+X(2026.72))/2} y="40" text-anchor="middle">Seven years, run on my own</text>
+              </g>
+              <g class="route-axis">
+                <line x1="20" y1="252" x2="1080" y2="252" />
+                {years.map((y) => (
+                  <g>
+                    <line x1={X(y)} y1="246" x2={X(y)} y2="258" />
+                    <text x={X(y)} y="278" text-anchor="middle">{y}</text>
+                  </g>
+                ))}
+              </g>
+              <polyline class="route-line" points={pts.map((p) => `${X(p.t)},${p.y}`).join(' ')} pathLength="1" />
+              {pts.filter((p) => p.label).map((p, i) => (
+                <g class={`callout ${p.kind || ''}`} style={`--d:${0.9 + i * 0.12}s`}>
+                  <circle cx={X(p.t)} cy={p.y} r={p.kind === 'end' ? 7 : 5} />
+                  <line x1={X(p.t)} y1={p.y} x2={X(p.t) + p.dx} y2={p.y + p.dy} />
+                  <text x={X(p.t) + p.dx + (p.dx < 0 ? -6 : 6)} y={p.y + p.dy + 5} text-anchor={p.dx < 0 ? 'end' : 'start'}>{p.label}</text>
+                </g>
+              ))}
+            </svg>
           </div>
-        ))}
+          <figcaption id="route-cap">The line shows direction, not data. Each bend is a decision to change course.<span class="swipe"> Swipe sideways to follow it.</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <dl class="title-block" aria-label="Key facts">
+          {site.facts.map((f) => (
+            <div>
+              <dt>{f.label}</dt>
+              <dd>{f.value}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
 
     <section class="section" id="journey">
       <div class="wrap split">
         <div class="side">
-          <div class="label">01 · The journey</div>
           <h2>{site.journey.heading}</h2>
           <p class="muted">{site.journey.intro}</p>
         </div>
         <ol class="timeline main">
           {site.journey.items.map((i) => (
             <li class={i.kind}>
-              <div class="when">{i.when}</div>
+              <div class="when">{i.when.replace(' · ', ', ')}</div>
               <h3>{i.title}</h3>
               <p class="muted">{i.text}</p>
             </li>
@@ -78,34 +128,31 @@ const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
     <section class="section alt" id="work">
       <div class="wrap">
         <div class="head">
-          <div class="label">02 · Case studies</div>
           <h2>{site.work.heading}</h2>
           <p class="muted">{site.work.intro}</p>
         </div>
-        <div class="cards">
+        <ol class="register">
           {studies.map((s) => (
-            <article class="card">
-              <div class="top">
-                <div class="code">{s.data.code} · {s.data.category}</div>
-                <div class="status">{s.data.status}</div>
-              </div>
-              <h3>{s.data.title}</h3>
-              <dl>
-                <div><dt>Problem</dt><dd>{s.data.card.problem}</dd></div>
-                <div><dt>What I did</dt><dd>{s.data.card.action}</dd></div>
-                <div><dt>Result</dt><dd class="result">{s.data.card.result}</dd></div>
-              </dl>
-              <a class="more" href={`/case-studies/${s.id}/`} aria-label={`Read the case study: ${s.data.title}`}>Read the case study →</a>
-            </article>
+            <li>
+              <a class="reg-link" href={`/case-studies/${s.id}/`}>
+                <span class="reg-code">{s.data.code}</span>
+                <span class="reg-main">
+                  <span class="reg-cat">{s.data.category}</span>
+                  <span class="reg-title">{s.data.title}</span>
+                  <span class="reg-problem">{s.data.card.problem}</span>
+                </span>
+                <span class="reg-result">{s.data.card.result}</span>
+                <span class="stamp">{s.data.status}</span>
+              </a>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
 
     <section class="section" id="breadth">
       <div class="wrap">
         <div class="head">
-          <div class="label">03 · Breadth</div>
           <h2>{site.breadth.heading}</h2>
         </div>
         <div class="grid-rule">
@@ -137,7 +184,6 @@ const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
     <section class="section alt" id="how">
       <div class="wrap">
         <div class="head">
-          <div class="label">04 · How I work</div>
           <h2>{site.how.heading}</h2>
           <p class="muted">{site.how.intro}</p>
         </div>
@@ -160,7 +206,6 @@ const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
     <section class="section dark" id="now">
       <div class="wrap split">
         <div class="side">
-          <div class="label">05 · What I build now</div>
           <h2>{site.now.heading}</h2>
           <p class="muted">{site.now.intro}</p>
         </div>
@@ -169,8 +214,8 @@ const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
             <div>
               <h3>{i.title}</h3>
               <p>{i.text}</p>
-              <div class="tools">{i.tools}</div>
-              {i.link && <a class="code-link" href={i.link}>{i.linkLabel} →</a>}
+              <div class="tools">{i.tools.replaceAll(' · ', ', ')}</div>
+              {i.link && <a class="code-link" href={i.link}>{i.linkLabel}</a>}
             </div>
           ))}
         </div>
@@ -180,13 +225,12 @@ const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
     <section class="section" id="lessons">
       <div class="wrap">
         <div class="head">
-          <div class="label">06 · What it taught me</div>
           <h2>{site.lessons.heading}</h2>
         </div>
         <div class="points">
           {site.lessons.items.map((i, n) => (
             <div>
-              <div class="n" aria-hidden="true">{n + 1}</div>
+              <div class="n" aria-hidden="true">Note {n + 1}</div>
               <h3>{i.title}</h3>
               <p>{i.text}</p>
             </div>
@@ -209,7 +253,7 @@ const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
         </div>
       </div>
       <div class="base">
-        <div>{site.name} · London</div>
+        <div>{site.name}, London</div>
         <div class="links">
           <a href={`mailto:${site.email}`}>{site.email}</a>
           <a href={site.linkedin}>LinkedIn</a>
