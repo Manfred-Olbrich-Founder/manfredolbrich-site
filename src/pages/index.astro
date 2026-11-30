@@ -5,6 +5,7 @@ import site from '../data/site.json';
 
 const studies = (await getCollection('case-studies')).sort((a, b) => a.data.order - b.data.order);
 const cvHref = site.cv || `mailto:${site.email}?subject=CV%20request`;
+const cvTarget = site.cv ? { target: "_blank", rel: "noopener noreferrer" } : {};
 const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
 const X = (y: number) => 44 + (y - 2019) * 132;
 const years = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
@@ -62,7 +63,7 @@ const tags = pts.filter((p) => p.title).map((p) => {
           )}
           <div class="btn-row">
             <a class="btn primary" href="#work">See the case studies</a>
-            <a class="btn outline" href={cvHref}>{cvLabel}</a>
+            <a class="btn outline" href={cvHref} {...cvTarget}>{cvLabel}</a>
           </div>
         </div>
         <figure class="hero-photo">
@@ -153,7 +154,7 @@ const tags = pts.filter((p) => p.title).map((p) => {
         <ol class="register">
           {studies.map((s) => (
             <li>
-              <a class="reg-link" href={`/case-studies/${s.id}/`}>
+              <a class="reg-link" href={`/case-studies/${s.id}/`} target="_blank" rel="noopener">
                 <span class="reg-code">{s.data.code}</span>
                 <span class="reg-main">
                   <span class="reg-cat">{s.data.category}</span>
@@ -234,7 +235,7 @@ const tags = pts.filter((p) => p.title).map((p) => {
               <h3>{i.title}</h3>
               <p>{i.text}</p>
               <div class="tools">{i.tools.replaceAll(' · ', ', ')}</div>
-              {i.link && <a class="code-link" href={i.link}>{i.linkLabel}</a>}
+              {i.link && <a class="code-link" href={i.link} target="_blank" rel="noopener noreferrer">{i.linkLabel}</a>}
             </div>
           ))}
         </div>
@@ -268,7 +269,7 @@ const tags = pts.filter((p) => p.title).map((p) => {
         </div>
         <div class="btn-row">
           <a class="btn primary" href={`mailto:${site.email}`}>Email me</a>
-          <a class="btn outline" href={cvHref}>{cvLabel}</a>
+          <a class="btn outline" href={cvHref} {...cvTarget}>{cvLabel}</a>
         </div>
       </div>
       <div class="base">
