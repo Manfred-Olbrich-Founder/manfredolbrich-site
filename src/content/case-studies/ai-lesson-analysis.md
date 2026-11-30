@@ -7,7 +7,7 @@ visual: "analysis"
 title: "AI lesson analysis with a human sign-off"
 summary: "How I turned lesson recordings into monthly evidence of progress that a parent can trust, with AI doing the reading and a tutor making the call."
 card:
-  problem: "Parents paid for tutoring and got anecdotes back. Nobody could show what a child had learned that month."
+  problem: "Parents paid for tutoring and got anecdotes back. Nobody could really show or check the progress a child had made, and problems only surfaced after bad exam results."
   action: "Specified a pipeline that measures every lesson transcript against the curriculum. AI drafts the monthly report and suggests a grade; the tutor confirms both. I set the prompt inputs, output formats and evaluation targets."
   result: "Progress reviews for 20 tutor–student pairs fell from a full day to about two hours."
 facts:
