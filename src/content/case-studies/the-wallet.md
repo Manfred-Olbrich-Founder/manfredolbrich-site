@@ -8,7 +8,7 @@ title: "The Wallet: subscriptions that survive real family life"
 summary: "How I replaced spreadsheets and guesswork with one account that tells a parent what they have paid for, tells a tutor what they are owed, and never gets in the way of a lesson."
 card:
   problem: "Parents saw a ledger of payments, not how many lessons they had left. Behind the scenes, matching customer payments to tutor invoices took detective work in spreadsheets."
-  action: "Designed a credit account that is created automatically when a parent signs their plan in the CRM, with clear rules for weekly cadence, five-week months and rescheduling."
+  action: "Designed a credit account that is created automatically when a parent signs their plan in HubSpot, our CRM, with clear rules for weekly cadence, five-week months and rescheduling."
   result: "Parents see their plan, remaining credits and next charge at a glance. Account managers stopped tracking lesson credits in spreadsheets."
 facts:
   - label: "My role"
@@ -16,7 +16,7 @@ facts:
   - label: "Worked with"
     value: "An external engineering team, sales and account managers"
   - label: "Connected systems"
-    value: "CRM, payments, virtual classroom, lesson transcripts"
+    value: "HubSpot CRM, payments, virtual classroom, lesson transcripts"
   - label: "When"
     value: "February to September 2026, two versions"
 problem:
@@ -34,13 +34,13 @@ steps:
   heading: "One payment sets everything in motion."
   items:
     - title: "A parent pays for a plan"
-      text: "The signed deal in the CRM carries the plan, the learners and the tutor."
+      text: "The signed deal in HubSpot, our CRM, carries the plan, the learners and the tutor."
     - title: "The account builds itself"
       text: "Credits, permissions and tutor rates are created automatically. Target: within five minutes."
     - title: "A weekly schedule appears"
       text: "Recurring lessons are generated from the plan, on a rolling window of six to eight weeks."
     - title: "A lesson is checked"
-      text: "Three signals confirm it really happened before any credit is used."
+      text: "Before any credit is used, three signals must agree: the lesson lasted at least 20 minutes, the assigned tutor was there, and the student spoke."
     - title: "Three records update at once"
       text: "The credit is used, the parent is told, and the lesson lands on the tutor's invoice."
 decisions:
@@ -82,17 +82,4 @@ result:
       text: "Stopped tracking lesson credits in spreadsheets. The system prompts them when a family needs attention."
     - title: "Finance"
       text: "Every customer payment ties to a lesson and every lesson ties to a tutor invoice. No more detective work."
-spec:
-  label: "The specification"
-  heading: "What I handed to engineering."
-  intro: "I wrote every line myself. The full document is available on request."
-  numbers:
-    - value: "9"
-      label: "user stories, for parents, tutors and the operations team"
-    - value: "14"
-      label: "sections of functional requirements"
-    - value: "18"
-      label: "acceptance criteria an engineer can test against"
-    - value: "2"
-      label: "versions, the second after edge cases surfaced in review"
 ---

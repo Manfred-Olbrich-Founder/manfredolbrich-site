@@ -5,7 +5,7 @@ category: "Technical delivery"
 status: "Delivered on budget"
 visual: "rescue"
 title: "Rescuing a half-built platform in two months"
-summary: "How I took an unfinished product with no engineering team to a working platform, on a fixed budget, while customers waited."
+summary: "How I took an unfinished product with no engineering team to a working platform, on a fixed budget, while customers waited and investors pressed hard for results."
 card:
   problem: "Spring 2026: the new platform was unfinished. It leaned too heavily on AI coding tools, so the code had flaws behind a polished screen, a problem many start-ups now share. The classroom software was unreliable, and customers were waiting."
   action: "Secured the cloud infrastructure and Google for Startups cloud credits, brought in a new engineering partner, wrote the scope and tested every release myself. In parallel I led the move of live classrooms from BigBlueButton to the Zoom Video SDK, with the cost model, and evaluated transcription providers."
@@ -23,8 +23,8 @@ problem:
   heading: "A product people had already bought, and it was not finished."
   lead: "In spring 2026 the new platform was months behind, and I had to finish it with a new team."
   points:
-    - title: "The build had stalled part-way"
-      text: "Core features that families were waiting for, including the learner profile and the admin tools, were incomplete."
+    - title: "It looked finished. It was not."
+      text: "The previous build had leaned too heavily on AI coding tools. The screens looked polished, but behind them the code was faulty, and core features families were waiting for, including the learner profile and the admin tools, did not work properly."
     - title: "The classroom kept failing"
       text: "The live lesson software was unreliable, and every failed lesson cost trust with a paying family."
     - title: "There was no engineering team"
@@ -65,10 +65,12 @@ result:
       text: "Every system the product depends on sat in company-owned accounts, with a clear handover."
 lessons:
   label: "What I would do differently"
-  heading: "Two honest lessons."
+  heading: "Three honest lessons."
   items:
     - title: "Say what is out of scope, twice"
       text: "I treated the classroom as separate work. Not everyone watching the project had heard that clearly, and it caused a delay I could have avoided. I now put “not included” in writing at the start."
     - title: "Ask to see it running"
       text: "Earlier in the project I accepted delivery dates I could not check. Now I ask for working software at every stage, however confident the estimate."
+    - title: "Keep key people close"
+      text: "I now update key stakeholders more often, in short and regular check-ins. It keeps everyone bought in, surfaces problems early and makes delivery smoother."
 ---

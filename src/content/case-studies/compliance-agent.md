@@ -24,7 +24,7 @@ problem:
   lead: "Every tutor works alone with a child. Vetting them is the one process that cannot be allowed to slip."
   points:
     - title: "Three checks, three places, all by hand"
-      text: "A criminal record check, a teacher record check and a search of public sources. Together they took about an hour per tutor."
+      text: "A criminal record (DBS) check, a check with the Teaching Regulation Agency (TRA) for any ban from teaching, and an open-source intelligence (OSINT) search of public sources. Together they took about an hour per tutor."
     - title: "No single record"
       text: "Results lived in inboxes and folders. Proving what was checked, when and by whom meant hunting for it."
     - title: "A check is only true on the day it is made"
@@ -38,9 +38,9 @@ steps:
     - title: "Criminal record status"
       text: "One agent checks whether the certificate is still current and saves the proof."
     - title: "Teacher record"
-      text: "A second agent checks for any ban or restriction from teaching."
+      text: "A second agent checks the Teaching Regulation Agency (TRA) record for any ban or restriction from teaching."
     - title: "Public-source search"
-      text: "A third agent searches public sources and grades anything it finds by severity, with links."
+      text: "A third agent runs an open-source intelligence (OSINT) search of public sources and grades anything it finds by severity, with links."
     - title: "One verdict"
       text: "PASS, HOLD or FAIL. A HOLD or FAIL alerts the head of tutoring at once."
 decisions:
@@ -71,17 +71,4 @@ result:
       text: "Each tutor has one file holding every check, its evidence and the decision made."
     - title: "Attention"
       text: "People spend their time on the cases that need judgement, not on the ones that are clear."
-spec:
-  label: "The specification"
-  heading: "Targets I set for engineering."
-  intro: "These are the design targets from my specification. The full document is available on request."
-  numbers:
-    - value: "5 min"
-      label: "for the two official checks, 95 times in 100"
-    - value: "8 min"
-      label: "for a standard public-source search"
-    - value: "90%"
-      label: "minimum precision on the most serious category of finding"
-    - value: "4"
-      label: "roles, each with its own level of access"
 ---

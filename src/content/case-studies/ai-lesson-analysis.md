@@ -5,7 +5,7 @@ category: "AI product"
 status: "Live with families"
 visual: "analysis"
 title: "AI lesson analysis with a human sign-off"
-summary: "How I turned lesson recordings into monthly evidence of progress that a parent can trust, with AI doing the reading and a tutor making the call."
+summary: "How I turned lesson recordings into monthly evidence of progress that a parent can trust, with AI doing the analysis and a tutor making the call."
 card:
   problem: "Parents paid for tutoring and got anecdotes back. Nobody could really show or check the progress a child had made, and problems only surfaced after bad exam results."
   action: "Specified a pipeline that measures every lesson transcript against the curriculum. AI drafts the monthly report and suggests a grade; the tutor confirms both. I set the prompt inputs, output formats and evaluation targets."
@@ -24,7 +24,7 @@ problem:
   lead: "Every parent asks it. In most tutoring, the honest answer is a tutor's impression."
   points:
     - title: "Parents got anecdotes"
-      text: "“She's doing well” is not evidence. Families paying for a premium service needed to see what had changed, topic by topic. In 2024 our tutors wrote reports after their lessons in a tool on the platform, and I chased the overdue ones myself."
+      text: "“She's doing well” is not evidence. Families paying for a premium service needed to see what had changed, topic by topic."
     - title: "The evidence existed, but nobody could read it all"
       text: "Every lesson was recorded. No person has time to watch hundreds of hours a month and compare them with the curriculum."
     - title: "Reviews ate whole days"
@@ -37,14 +37,14 @@ steps:
       text: "In month one, a diagnostic scores every topic red, amber or green."
     - title: "Transcribe each lesson"
       text: "Audio, whiteboard and chat are captured with consent, and the transcript shows who said what."
-    - title: "Measure against the curriculum"
-      text: "AI maps the lesson to syllabus topics, drafts the monthly report and suggests a current grade."
+    - title: "Measure every lesson"
+      text: "AI analyses each lesson as it happens, mapping it to syllabus topics and comparing it with the baseline and the curriculum. The more lessons it reads, the clearer the picture of how the child learns."
     - title: "The tutor decides"
-      text: "The tutor corrects and confirms the draft. An account manager then approves it."
+      text: "AI drafts the monthly report and suggests a current grade. The tutor corrects and confirms both, and an account manager then approves the report."
     - title: "The parent sees progress"
       text: "One page updates each month, with an email to say it is ready."
 decisions:
-  heading: "Seven calls I made, and why."
+  heading: "Six calls I made, and why."
   items:
     - title: "AI drafts, a person decides"
       text: "This is a report about a child, read by their parent. Nothing reaches a family until the tutor who taught the lessons has confirmed it. The AI saves the tutor's time; it does not replace their judgement."
@@ -54,8 +54,6 @@ decisions:
       text: "The month-one baseline never changes. Every later month is measured against it, so progress means the same thing in month two and month ten."
     - title: "A published month cannot be edited"
       text: "Each monthly update is stored as its own snapshot. A correction goes back through the tutor's approval; nobody can quietly rewrite history."
-    - title: "Cut what costs more than it gives"
-      text: "My first AI specification, in 2023, included reading students' emotions from their voice. When it proved too complex and costly for what it added, I removed it from the scope."
     - title: "A summary a parent can read in a minute"
       text: "When AI could summarise each lesson, I set the format: what happened in two or three sentences, each topic marked as new, reinforced or checked, engagement described in words, not made-up scores, and what the tutor and parent should do next."
     - title: "Children's data gets the strictest rule"
@@ -63,7 +61,7 @@ decisions:
 extra:
   label: "What the parent sees"
   heading: "One page, four answers."
-  intro: "Clear enough for a parent who is not a teacher. A section with no data yet says what will appear and when, so it never looks broken."
+  intro: "Written for a parent, not a teacher. In the first weeks some sections have no data yet. Instead of an empty box, each one explains what it will show and when it will fill in."
   items:
     - title: "Which gaps are closing?"
       text: "Each weak topic has a bar showing where the child started and where they are now."
@@ -82,17 +80,4 @@ result:
       text: "Get structured evidence of progress every month, in place of anecdotal updates."
     - title: "Tutors"
       text: "Start each monthly report from a draft built on their own lessons, then correct and confirm it."
-spec:
-  label: "The specification"
-  heading: "What I handed to engineering."
-  intro: "The numbers below are from the parent progress page. The full documents are available on request."
-  numbers:
-    - value: "4"
-      label: "components on one page"
-    - value: "13"
-      label: "acceptance criteria an engineer can test against"
-    - value: "3"
-      label: "quality targets for the AI"
-    - value: "2"
-      label: "human checks before anything reaches a parent"
 ---

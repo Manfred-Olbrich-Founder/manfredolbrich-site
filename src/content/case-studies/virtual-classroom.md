@@ -44,7 +44,7 @@ steps:
     - title: "Works on an iPad"
       text: "Many tutors taught on iPads, so the whole whiteboard had to work by touch."
 decisions:
-  heading: "Seven calls I made, and why."
+  heading: "Six calls I made, and why."
   items:
     - title: "Don't make tutors write like programmers"
       text: "Graphs failed when a tutor typed a function the normal way, such as e^x. Instead of teaching tutors a strict syntax, we built a translator that turns everyday maths notation into what the graphing engine expects."
@@ -53,11 +53,9 @@ decisions:
     - title: "Ship the simple version, then replace it"
       text: "Full video recording was not yet possible, so we first gave tutors a PDF of the whiteboard after each lesson. When recording became possible, it replaced the PDF."
     - title: "Recording had to capture the whiteboard, not just the faces"
-      text: "Recordings were for students to revise and for us to settle disagreements fairly. The standard recording tool kept only 7 of our 25 whiteboard annotation types, which made it useless for both. That requirement drove us to build our own."
-    - title: "Let visitors see a real lesson"
-      text: "I came up with Experience It. Any visitor to our website, from search or an ad, could click a button and, if a group course was running live, join the classroom anonymously to watch it. No demo video could show the classroom as well as a real lesson. It was hard to build, but it made the product easier to understand, so we built it and launched it."
-    - title: "Private lessons stay private"
-      text: "I designed Experience It for group courses only. When a user pointed out that a private session could still be reached, I had it locked to public group courses, because nobody wants a stranger appearing in a private lesson."
+      text: "Recordings let students revise and let us settle disagreements fairly, so they had to show everything the tutor wrote. The standard recording tool captured only 7 of our 25 types of whiteboard annotation. So we built our own: the tutor shares their whole screen, we record that same live stream in the browser, and our server merges it with the audio into one video and stores it in the cloud, ready to replay."
+    - title: "Experience It: let visitors see a real lesson"
+      text: "I came up with **Experience It**. Any visitor to our website, from search or an ad, could click a button and, if a group course was running live, join the classroom anonymously to watch it. No demo video could show the classroom as well as a real lesson. It was hard to build, but it made the product easier to understand and showcased the platform at its best, which helped persuade new visitors to sign up. So we built it and launched it."
     - title: "Try, measure, change course"
       text: "Recording took three failed approaches before the fourth worked. Each one was tested properly and dropped for a clear reason: missing annotations, a missing shared screen, then too much strain on the tutor's computer."
 extra:
@@ -66,19 +64,17 @@ extra:
   intro: "None of these had a ready-made answer."
   items:
     - title: "The graph that crashed the board"
-      text: "Plotting a function froze the whole whiteboard. We traced it to how the points were drawn and stored, and one change of method fixed it."
+      text: "Plotting a function froze the whole whiteboard. The graph was drawn as thousands of separate dots, each saved to the database. Drawing it instead as one continuous line, made of short connected segments, fixed it."
     - title: "Our own coordinate grid"
       text: "No grid library let a tutor pick their own axes, so we built one, including polar coordinates."
     - title: "Safari blocked the music"
       text: "Safari will not play sound without permission. Safari users get a one-time button, without slowing the tool down for everyone else."
     - title: "One video, many sources"
-      text: "Screen, audio and annotations had to merge into one file small enough to store cheaply and upload quickly. We tuned the quality settings to find the balance."
-    - title: "Touch in a mouse world"
-      text: "The third-party libraries assumed a mouse. We rewrote parts of them so drag-and-drop works with a finger."
+      text: "Screen, audio and annotations had to become one video. Too high a quality and each file ran to gigabytes, slow to upload and costly to store; too low and the lesson was hard to follow. We tested the quality settings until we found a file size that was quick to upload and cheap to keep, while still clear to watch."
     - title: "A map of the board"
       text: "A small live map of the whole whiteboard, so a tutor can jump to any section. We found no library for it, so it was written from scratch."
 result:
-  heading: "A classroom built for teaching."
+  heading: "A classroom built for teaching any subject."
   items:
     - title: "Shipped"
       text: "The new classroom went live for tutors in 2021, and recording and touch support followed in 2022."
@@ -90,25 +86,4 @@ result:
       text: "A rebuilt classroom went live in September 2025. It worked on phones, let everyone write on the whiteboard at once, let students follow the tutor's cursor, added breakout rooms and recorded every lesson automatically."
     - title: "Foundation"
       text: "Three years inside this software taught me exactly where its limits were. That knowledge shaped the decision to replace it in 2026."
-spec:
-  label: "In numbers"
-  heading: "The size of the problem."
-  intro: "Taken from the technical reports behind the R&D tax credit claims."
-  numbers:
-    - value: "25"
-      label: "types of whiteboard annotation we built"
-    - value: "7"
-      label: "of them the standard recording tool could capture"
-    - value: "4"
-      label: "approaches to recording before one worked"
-    - value: "2"
-      label: "R&D tax credit claims"
-lessons:
-  label: "What did not work"
-  heading: "Honest about the gaps."
-  items:
-    - title: "Music on iPhone and iPad"
-      text: "Apple's rules stopped music playing automatically on iOS. We tried several workarounds and, by the end of 2022, none was reliable."
-    - title: "Building on someone else's foundation"
-      text: "Extending open-source software let us launch fast, but every new feature meant working around its design. Next time I would weigh that cost earlier."
 ---
