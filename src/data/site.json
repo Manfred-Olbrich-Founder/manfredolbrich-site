@@ -286,7 +286,7 @@
     ]
   },
   "testimonials": {
-    "show": true,
+    "show": false,
     "heading": "What people say.",
     "items": [
       { "quote": "", "name": "", "role": "Parent" },
