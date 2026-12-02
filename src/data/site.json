@@ -12,10 +12,22 @@
     "caption": "Manfred Olbrich, London"
   },
   "facts": [
-    { "value": "7 years", "label": "founder & CEO, running it on my own" },
-    { "value": "5,000+", "label": "families supported" },
-    { "value": "96%", "label": "parent satisfaction" },
-    { "value": "£1.6m", "label": "raised in equity and debt" }
+    {
+      "value": "7 years",
+      "label": "founder & CEO, running it on my own"
+    },
+    {
+      "value": "5,000+",
+      "label": "families supported"
+    },
+    {
+      "value": "96%",
+      "label": "parent satisfaction"
+    },
+    {
+      "value": "£1.6m",
+      "label": "raised in equity and debt"
+    }
   ],
   "offer": {
     "heading": "What I do now.",
@@ -49,8 +61,14 @@
     "heading": "Engineer, tutor, founder.",
     "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and ran a company on my own for seven years: the idea, the launch, three pivots, fundraising, growth and handover.",
     "about": [
-      { "value": "£500k", "label": "peak annual revenue" },
-      { "value": "18", "label": "peak team, across three countries" }
+      {
+        "value": "£500k",
+        "label": "peak annual revenue"
+      },
+      {
+        "value": "18",
+        "label": "peak team, across three countries"
+      }
     ],
     "caption": "Each bend is a decision to change course.",
     "items": [
@@ -122,11 +140,8 @@
         "title": "AI & automation",
         "icon": "<rect x=\"5\" y=\"7\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M12 3v4M9 12h.01M15 12h.01M9 15h6\"/>",
         "points": [
-          "Specified BrightPath's lesson pipeline: speaker-labelled transcripts, curriculum mapping, monthly reports drafted on Google Gemini models",
-          "A tutor confirms every draft before a parent sees it",
-          "Set evaluation targets for invented content, agreement with human reviewers and response time",
-          "Designed retrieval-grounded chat and a multi-agent system for tutor background checks",
-          "Built CRM workflows so tutor interviews and trial lessons were booked without chasing by email"
+          "Specified BrightPath's lesson pipeline: speaker-labelled transcripts, curriculum mapping and monthly reports drafted on Google Gemini models, each confirmed by a tutor",
+          "Set evaluation targets for invented content, agreement with human reviewers and response time"
         ]
       },
       {
@@ -141,8 +156,7 @@
         "title": "Fundraising",
         "icon": "<path d=\"M4 18l5-5 4 3 7-8\"/><path d=\"M15 8h5v5\"/>",
         "points": [
-          "Raised £1.6m in equity and debt",
-          "Reported to investors every month",
+          "Raised £1.6m in equity and debt, and reported to investors every month",
           "Built the business plans and financial models for every stage, up to the 2026–2030 plan"
         ]
       },
@@ -151,8 +165,6 @@
         "icon": "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M3 19c0-3 3-5 6-5s6 2 6 5M15 14c3 0 6 1.5 6 4.5\"/>",
         "points": [
           "Hired and led a peak team of 18 across three countries: sales, marketing, support and engineering",
-          "Second-round candidates did a written work sample",
-          "Wrote the sales guide and objection-handling lines new hires trained on",
           "Ran HR myself: platforms, contracts, performance reviews and the handbook"
         ]
       },
@@ -161,16 +173,14 @@
         "icon": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M8 9h8M8 13h8M8 17h4\"/>",
         "points": [
           "Ran bookkeeping and financial reporting",
-          "Prepared and won two R&D tax credit claims",
-          "Applied twice for an Innovate UK Smart grant, narrowly missing the second time"
+          "Prepared and won two R&D tax credit claims"
         ]
       },
       {
         "title": "Safeguarding & data",
         "icon": "<path d=\"M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z\"/><path d=\"M9 12l2 2 4-4\"/>",
         "points": [
-          "Built the safeguarding framework",
-          "Set the access and GDPR rules for children's data",
+          "Built the safeguarding framework, and the access and GDPR rules for children's data",
           "Identity and right-to-work checks for tutors"
         ]
       },
@@ -179,7 +189,6 @@
         "icon": "<path d=\"M8 12l3 3 5-6\"/><circle cx=\"12\" cy=\"12\" r=\"9\"/>",
         "points": [
           "Free group tutoring for disadvantaged pupils in Ireland with the charity Teach One, Save One, on our platform at no cost",
-          "A referral scheme for tutors to bring their private students onto the platform",
           "Sold lesson packs through an employee-benefits marketplace"
         ]
       },
@@ -188,19 +197,15 @@
         "icon": "<path d=\"M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z\"/><path d=\"M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12\"/>",
         "points": [
           "Ads to free masterclasses, one click from ad to course: 5,000+ students in four months",
-          "Tested campaigns before scaling and tracked each one to its leads",
-          "Used Google Analytics and Microsoft Clarity to find where visitors left, and fixed those pages first",
-          "A free 68-question GCSE diagnostic test and community masterclasses that brought in families"
+          "Used Google Analytics and Microsoft Clarity to find where visitors left, and fixed those pages first"
         ]
       },
       {
         "title": "Sales & CRM",
         "icon": "<path d=\"M3 3v18h18\"/><path d=\"M7 15l4-4 3 3 5-6\"/>",
         "points": [
-          "Ran sales myself for more than two years: calls with parents, trial lessons, follow-ups and closing",
-          "Ran HubSpot from the start: pipelines, forms, email sequences, workflows and funnel reports",
-          "Handed a tested process to the sales team I hired",
-          "B2B: bid for a national charity's tutoring tender, won a 12-month staff training plan with a multinational, and designed an English course with medical vocabulary"
+          "Ran sales myself for more than two years, then handed a tested process to the sales team I hired",
+          "Ran HubSpot from the start: pipelines, forms, email sequences, workflows and funnel reports"
         ]
       }
     ]
@@ -211,12 +216,34 @@
       {
         "title": "Platforms I led",
         "note": "Specified, managed and tested by me. Built by my engineering teams.",
-        "items": ["Angular", "React", "Node.js", "Python", "MongoDB", "AWS", "Google Cloud", "BigBlueButton", "WebRTC", "Zoom Video SDK"]
+        "items": [
+          "Angular",
+          "React",
+          "Node.js",
+          "Python",
+          "MongoDB",
+          "AWS",
+          "Google Cloud",
+          "BigBlueButton",
+          "WebRTC",
+          "Zoom Video SDK"
+        ]
       },
       {
         "title": "Hands-on, in daily use",
         "note": "Tools I build and run myself.",
-        "items": ["Gemini API", "Google AI Studio", "Google Apps Script", "Claude Code", "HubSpot", "Stripe", "WhatsApp Business API", "Zapier", "Make", "n8n"]
+        "items": [
+          "Gemini API",
+          "Google AI Studio",
+          "Google Apps Script",
+          "Claude Code",
+          "HubSpot",
+          "Stripe",
+          "WhatsApp Business API",
+          "Zapier",
+          "Make",
+          "n8n"
+        ]
       }
     ]
   },
@@ -224,10 +251,22 @@
     "heading": "How I work.",
     "intro": "Measured across six years of my own sent email, and shown in what I did with it.",
     "stats": [
-      { "value": "26 min", "label": "my typical reply time" },
-      { "value": "63%", "label": "of replies sent within an hour" },
-      { "value": "16,500", "label": "emails I wrote" },
-      { "value": "744", "label": "organisations I dealt with" }
+      {
+        "value": "26 min",
+        "label": "my typical reply time"
+      },
+      {
+        "value": "63%",
+        "label": "of replies sent within an hour"
+      },
+      {
+        "value": "16,500",
+        "label": "emails I wrote"
+      },
+      {
+        "value": "744",
+        "label": "organisations I dealt with"
+      }
     ],
     "items": [
       {
@@ -277,21 +316,51 @@
   "lessons": {
     "heading": "Six things I would tell my 2019 self.",
     "items": [
-      { "title": "Ship the simple version first.", "text": "I would go to market sooner with less, and let customers tell me what to add." },
-      { "title": "Hire slowly, and never out of pressure.", "text": "Hire for a need you can already see, and never without a detailed reference." },
-      { "title": "Say the hard thing early.", "text": "A problem raised early is small. Raised late, it is expensive." },
-      { "title": "Write everything down.", "text": "A record of decisions, every week and every month, keeps you honest when things get hard." },
-      { "title": "No company is worth your health.", "text": "Rest, and knowing when to change course, are part of the job." },
-      { "title": "Hard decisions are part of the job.", "text": "Make them on the facts, by the book and face to face." }
+      {
+        "title": "Ship the simple version first.",
+        "text": "I would go to market sooner with less, and let customers tell me what to add."
+      },
+      {
+        "title": "Hire slowly, and never out of pressure.",
+        "text": "Hire for a need you can already see, and never without a detailed reference."
+      },
+      {
+        "title": "Say the hard thing early.",
+        "text": "A problem raised early is small. Raised late, it is expensive."
+      },
+      {
+        "title": "Write everything down.",
+        "text": "A record of decisions, every week and every month, keeps you honest when things get hard."
+      },
+      {
+        "title": "No company is worth your health.",
+        "text": "Rest, and knowing when to change course, are part of the job."
+      },
+      {
+        "title": "Hard decisions are part of the job.",
+        "text": "Make them on the facts, by the book and face to face."
+      }
     ]
   },
   "testimonials": {
     "show": false,
     "heading": "What people say.",
     "items": [
-      { "quote": "", "name": "", "role": "Parent" },
-      { "quote": "", "name": "", "role": "Investor" },
-      { "quote": "", "name": "", "role": "Tutor" }
+      {
+        "quote": "",
+        "name": "",
+        "role": "Parent"
+      },
+      {
+        "quote": "",
+        "name": "",
+        "role": "Investor"
+      },
+      {
+        "quote": "",
+        "name": "",
+        "role": "Tutor"
+      }
     ]
   },
   "contact": {

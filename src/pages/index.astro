@@ -51,9 +51,9 @@ const tags = pts.filter((p) => p.title).map((p) => {
       <a class="brand" href="/">{site.name}</a>
       <nav class="site-nav" aria-label="Main">
         <a href="#work">Case studies</a>
+        <a href="#build">Build</a>
         <a href="#journey">Journey</a>
         <a href="#how">How I work</a>
-        <a href="#build">Build</a>
         <a class="nav-cta" href="#contact">Talk to me</a>
       </nav>
     </div>
@@ -145,6 +145,27 @@ const tags = pts.filter((p) => p.title).map((p) => {
             </li>
           ))}
         </ol>
+      </div>
+    </section>
+
+    <!-- 5. I still build (moved up: the hands-on proof) -->
+    <section class="section dark" id="build">
+      <div class="wrap">
+        <div class="head">
+          <h2>{site.now.heading}</h2>
+          <p class="muted">{site.now.intro}</p>
+        </div>
+        <div class="cards3">
+          {site.now.items.map((i) => (
+            <div class="card build">
+              <span class="pill on-dark">{i.status}</span>
+              <h3>{i.title}</h3>
+              <p>{i.text}</p>
+              <ul class="chips small">{i.tools.split(' · ').map((t) => <li>{t}</li>)}</ul>
+              {i.link && <a class="more" href={i.link} target="_blank" rel="noopener noreferrer">{i.linkLabel} →</a>}
+            </div>
+          ))}
+        </div>
       </div>
     </section>
 
@@ -266,27 +287,6 @@ const tags = pts.filter((p) => p.title).map((p) => {
             <div>
               <h3>{i.title}</h3>
               <p>{i.text}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. I still build -->
-    <section class="section dark" id="build">
-      <div class="wrap">
-        <div class="head">
-          <h2>{site.now.heading}</h2>
-          <p class="muted">{site.now.intro}</p>
-        </div>
-        <div class="cards3">
-          {site.now.items.map((i) => (
-            <div class="card build">
-              <span class="pill on-dark">{i.status}</span>
-              <h3>{i.title}</h3>
-              <p>{i.text}</p>
-              <ul class="chips small">{i.tools.split(' · ').map((t) => <li>{t}</li>)}</ul>
-              {i.link && <a class="more" href={i.link} target="_blank" rel="noopener noreferrer">{i.linkLabel} →</a>}
             </div>
           ))}
         </div>
