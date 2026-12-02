@@ -12,7 +12,7 @@ const caseStudies = defineCollection({
     status: z.string(),
     title: z.string(),
     summary: z.string(),
-    card: z.object({ problem: z.string(), action: z.string(), result: z.string() }),
+    card: z.object({ problem: z.string(), action: z.string(), result: z.string(), headline: z.string().optional() }),
     facts: z.array(z.object({ label: z.string(), value: z.string() })),
     problem: z.object({ heading: z.string(), lead: z.string(), points: z.array(item) }),
     steps: z.object({ label: z.string(), heading: z.string(), items: z.array(item) }),

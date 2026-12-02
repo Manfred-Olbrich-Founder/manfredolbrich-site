@@ -10,6 +10,7 @@ card:
   problem: "Parents saw a ledger of payments, not how many lessons they had left. Behind the scenes, matching customer payments to tutor invoices took detective work in spreadsheets."
   action: "Designed a credit account that is created automatically when a parent signs their plan in HubSpot, our CRM, with clear rules for weekly cadence, five-week months and rescheduling."
   result: "Parents see their plan, remaining credits and next charge at a glance. Account managers stopped tracking lesson credits in spreadsheets."
+  headline: "Parents see their plan, remaining credits and next charge at a glance. Account managers stopped tracking lesson credits in spreadsheets."
 facts:
   - label: "My role"
     value: "Product owner and author of the specification"

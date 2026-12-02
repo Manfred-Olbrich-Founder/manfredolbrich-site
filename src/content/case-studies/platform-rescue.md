@@ -10,6 +10,7 @@ card:
   problem: "Spring 2026: the new platform was unfinished. It leaned too heavily on AI coding tools, so the code had flaws behind a polished screen, a problem many start-ups now share. The classroom software was unreliable, and customers were waiting."
   action: "Secured the cloud infrastructure and Google for Startups cloud credits, brought in a new engineering partner, wrote the scope and tested every release myself. In parallel I led the move of live classrooms from BigBlueButton to the Zoom Video SDK, with the cost model, and evaluated transcription providers."
   result: "The core platform was delivered on budget and demonstrated to investors within about two months."
+  headline: "Core platform delivered on budget and demonstrated to investors within about two months."
 facts:
   - label: "My role"
     value: "CEO, acting as product owner, delivery lead and tester"

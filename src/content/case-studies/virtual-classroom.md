@@ -10,6 +10,7 @@ card:
   problem: "Video-call tools were not built for teaching. A maths tutor could not draw a graph, a music teacher could not write notation, and nothing fitted together."
   action: "Specified and led the build of our own virtual classroom on top of open-source software: maths and music tools, a whiteboard with drag-and-drop, video recording with every annotation, iPad support, and servers that scale up before peak hours."
   result: "Shipped to tutors in 2021 and extended through 2022. The work was documented in two R&D tax credit claims."
+  headline: "Shipped to tutors in 2021 and extended through 2022. Documented in two R&D tax credit claims."
 facts:
   - label: "My role"
     value: "Founder and CEO, acting as product owner and lead tester"

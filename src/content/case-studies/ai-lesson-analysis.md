@@ -10,6 +10,7 @@ card:
   problem: "Parents paid for tutoring and got anecdotes back. Nobody could really show or check the progress a child had made, and problems only surfaced after bad exam results."
   action: "Specified a pipeline that measures every lesson transcript against the curriculum. AI drafts the monthly report and suggests a grade; the tutor confirms both. I set the prompt inputs, output formats and evaluation targets."
   result: "Progress reviews for 20 tutor–student pairs fell from a full day to about two hours."
+  headline: "Progress reviews for 20 tutor–student pairs: a full day → about 2 hours."
 facts:
   - label: "My role"
     value: "Product owner. I wrote the specifications and set the quality targets"

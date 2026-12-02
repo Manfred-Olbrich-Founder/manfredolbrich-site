@@ -10,6 +10,7 @@ card:
   problem: "To reach a gold standard, every tutor who works with children needs more than a criminal record (DBS) check: a teaching-ban check with the Teaching Regulation Agency and a search of public sources too. Done by hand, they were slow and left no single record."
   action: "Designed an orchestrator that runs the DBS, teacher-record and open-source safety checks, retries or falls back when one fails, and returns PASS, HOLD or FAIL with an audit trail. A person decides every HOLD."
   result: "Vetting time fell from an hour per tutor to 15 minutes on average."
+  headline: "Vetting time: 1 hour per tutor → 15 minutes on average."
 facts:
   - label: "My role"
     value: "Designer of the system and author of the specification"

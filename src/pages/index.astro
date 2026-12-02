@@ -5,8 +5,18 @@ import site from '../data/site.json';
 
 const studies = (await getCollection('case-studies')).sort((a, b) => a.data.order - b.data.order);
 const cvHref = site.cv || `mailto:${site.email}?subject=CV%20request`;
-const cvTarget = site.cv ? { target: "_blank", rel: "noopener noreferrer" } : {};
-const cvLabel = site.cv ? 'Download CV' : 'Request my CV';
+const cvTarget = site.cv ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+const cvLabel = site.cv ? 'See my CV' : 'Request my CV';
+const mail = `mailto:${site.email}`;
+// Short version of the problem for the card: whole sentences, stopping once it says enough (about 70 characters).
+const first = (t: string) => {
+  const parts = t.match(/[^.!?]+[.!?]+(\s|$)/g) ?? [t];
+  let out = '';
+  for (const p of parts) { out += p; if (out.length >= 70) break; }
+  return out.trim();
+};
+
+// The journey line: a drawing of direction, not data. Wide screens only; the list below it is the readable version.
 const X = (y: number) => 44 + (y - 2019) * 132;
 const years = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
 type P = { t: number; y: number; n?: string; title?: string; sub?: string; side?: 'l' | 'r'; ty?: number; kind?: string };
@@ -32,187 +42,226 @@ const tags = pts.filter((p) => p.title).map((p) => {
 ---
 
 <Base
-  title="Manfred Olbrich — founder, AI product and deployment"
-  description="Engineer turned founder. Seven years building an AI tutoring company, told through four case studies."
+  title="Manfred Olbrich — former founder, AI deployment"
+  description="Former founder and CEO. Seven years building an AI-augmented tutoring platform from scratch. Looking for a Forward Deployed Engineer / AI deployment role."
 >
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/">{site.name}</a>
       <nav class="site-nav" aria-label="Main">
-        <a href="#journey">Journey</a>
         <a href="#work">Case studies</a>
-        <a href="#breadth">Breadth</a>
+        <a href="#journey">Journey</a>
         <a href="#how">How I work</a>
-        <a href="#now">Now</a>
-        <a class="nav-cta" href="#contact">Get in touch</a>
+        <a href="#build">Build</a>
+        <a class="nav-cta" href="#contact">Talk to me</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="top">
-      <div class="wrap hero-grid">
-        <div class="hero-text">
+  <main id="main">
+    <!-- 1. Hero -->
+    <section class="hero2" id="top">
+      <div class="wrap hero2-grid">
+        <div class="hero2-text">
           <p class="role">{site.hero.label}</p>
           <h1>{site.hero.headline}</h1>
-          <p class="intro">{site.hero.intro}</p>
-          {site.hero.skills && (
-            <ul class="skills" aria-label="Skills">
-              {site.hero.skills.split(' · ').map((s) => <li>{s}</li>)}
-            </ul>
-          )}
+          <p class="sub">{site.hero.sub}</p>
+          <p class="ask"><span class="ask-dot" aria-hidden="true"></span>{site.hero.ask}</p>
           <div class="btn-row">
-            <a class="btn primary" href="#work">See the case studies</a>
-            <a class="btn outline" href={cvHref} {...cvTarget}>{cvLabel}</a>
+            <a class="btn light" href={mail}>Talk to me</a>
+            <a class="btn ghost" href={cvHref} {...cvTarget}>{cvLabel}</a>
           </div>
         </div>
-        <figure class="hero-photo">
-          <img src="/portrait.jpg" alt="Portrait of Manfred Olbrich" width="587" height="612" />
+        <figure class="hero2-photo">
+          <img src="/portrait.jpg" alt="Portrait of Manfred Olbrich" width="587" height="612" fetchpriority="high" />
+          <figcaption>{site.hero.caption}</figcaption>
         </figure>
       </div>
+    </section>
 
+    <!-- 2. Proof strip -->
+    <section class="proof" aria-label="Key numbers">
       <div class="wrap">
-        <figure class="route" aria-labelledby="route-cap">
-          <div class="route-scroll">
-            <svg viewBox="0 0 1100 380" role="img" aria-labelledby="route-title">
-              <title id="route-title">A line drawn from December 2019 to September 2026, bending at each of three pivots.</title>
-              <g class="route-dim">
-                <line x1={X(2019.95)} y1="18" x2={X(2019.95)} y2="230" class="ext" />
-                <line x1={X(2026.72)} y1="18" x2={X(2026.72)} y2="80" class="ext" />
-                <line x1={X(2019.95) + 2} y1="22" x2={X(2026.72) - 2} y2="22" />
-                <path d={`M${X(2019.95)} 22 l18 -7 v14 z M${X(2026.72)} 22 l-18 -7 v14 z`} class="arrow" />
-                <rect x={(X(2019.95) + X(2026.72)) / 2 - 170} y="6" width="340" height="32" class="dim-bg" />
-                <text x={(X(2019.95) + X(2026.72)) / 2} y="30" text-anchor="middle">Seven years, run on my own</text>
-              </g>
-              <g class="route-axis">
-                <line x1="20" y1="324" x2="1080" y2="324" />
-                {years.map((y) => (
-                  <g>
-                    <line x1={X(y)} y1="316" x2={X(y)} y2="332" />
-                    <text x={X(y)} y="358" text-anchor="middle">{y}</text>
-                  </g>
-                ))}
-              </g>
-              <polyline class="route-halo" points={pts.map((p) => `${X(p.t)},${p.y}`).join(' ')} />
-              <polyline class="route-line" points={pts.map((p) => `${X(p.t)},${p.y}`).join(' ')} pathLength="1" />
-              {tags.map((g, i) => (
-                <g class={`tag ${g.kind || ''}`} style={`--d:${1.1 + i * 0.12}s`}>
-                  <line x1={g.x0} y1={g.ny} x2={g.ax} y2={g.ay} class="leader" />
-                  <rect x={g.x} y={g.y} width={g.w} height={g.h} rx="3" />
-                  <text x={g.x + 16} y={g.y + (g.sub ? 22 : 21)} class="t1">{g.title}</text>
-                  {g.sub && <text x={g.x + 16} y={g.y + 41} class="t2">{g.sub}</text>}
-                </g>
-              ))}
-              {pts.filter((p) => p.title || p.n).map((p) => (
-                <g class={`node ${p.kind || ''}`}>
-                  <circle cx={X(p.t)} cy={p.y} r={p.n ? 15 : 9} />
-                  {p.n && <text x={X(p.t)} y={p.y + 6} text-anchor="middle">{p.n}</text>}
-                </g>
-              ))}
-            </svg>
-          </div>
-          <figcaption id="route-cap">The line shows direction, not data. Each bend is a decision to change course.<span class="swipe"> Swipe sideways to follow it.</span></figcaption>
-        </figure>
-      </div>
-
-      <div class="wrap">
-        <dl class="title-block" aria-label="Key facts">
+        <dl class="proof-grid">
           {site.facts.map((f) => (
             <div>
-              <dt>{f.label}</dt>
               <dd>{f.value}</dd>
+              <dt>{f.label}</dt>
             </div>
           ))}
         </dl>
       </div>
     </section>
 
-    <section class="section" id="journey">
-      <div class="wrap split">
-        <div class="side">
-          <h2>{site.journey.heading}</h2>
-          <p class="muted">{site.journey.intro}</p>
-        </div>
-        <ol class="timeline main">
-          {site.journey.items.map((i) => (
-            <li class={i.kind}>
-              <div class="when">{i.when.replace(' · ', ', ')}</div>
+    <!-- 3. What I do now -->
+    <section class="section" id="now">
+      <div class="wrap">
+        <div class="head"><h2>{site.offer.heading}</h2></div>
+        <div class="cards3">
+          {site.offer.items.map((i, n) => (
+            <a class={`card offer ${n === 0 ? 'lead-card' : ''}`} href={i.link}>
               <h3>{i.title}</h3>
-              <p class="muted">{i.text}</p>
-            </li>
+              <p>{i.text}</p>
+              <span class="more">{i.linkLabel} →</span>
+            </a>
           ))}
-        </ol>
+        </div>
       </div>
     </section>
 
+    <!-- 4. Case studies -->
     <section class="section alt" id="work">
       <div class="wrap">
         <div class="head">
           <h2>{site.work.heading}</h2>
           <p class="muted">{site.work.intro}</p>
         </div>
-        <ol class="register">
+        <ol class="cases">
           {studies.map((s) => (
-            <li>
-              <a class="reg-link" href={`/case-studies/${s.id}/`} target="_blank" rel="noopener">
-                <span class="reg-code">{s.data.code}</span>
-                <span class="reg-main">
-                  <span class="reg-cat">{s.data.category}</span>
-                  <span class="reg-title">{s.data.title}</span>
-                  <span class="reg-problem">{s.data.card.problem}</span>
-                </span>
-                <span class="reg-result">{s.data.card.result}</span>
-                <span class="stamp">{s.data.status}</span>
-              </a>
+            <li class="card case-card">
+              <div class="case-top">
+                <span class="code">{s.data.code}</span>
+                <span class="pill">{s.data.status}</span>
+              </div>
+              <h3><a href={`/case-studies/${s.id}/`} target="_blank" rel="noopener">{s.data.title}</a></h3>
+              <div class="case-body">
+                <div class="case-cols">
+                  <div>
+                    <div class="k">Problem</div>
+                    <p>{first(s.data.card.problem)}</p>
+                  </div>
+                  <div>
+                    <div class="k">What I did</div>
+                    <p>{s.data.card.action}</p>
+                  </div>
+                </div>
+                <div class="case-result">
+                  <div class="k">Result</div>
+                  <p class="big">{s.data.card.headline || s.data.card.result}</p>
+                </div>
+              </div>
+              <a class="more" href={`/case-studies/${s.id}/`} target="_blank" rel="noopener" aria-label={`Read the full case study: ${s.data.title}`}>Read the full case study →</a>
             </li>
           ))}
         </ol>
       </div>
     </section>
 
-    <section class="section" id="breadth">
+    <!-- 5. The journey -->
+    <section class="section" id="journey">
       <div class="wrap">
-        <div class="head">
-          <h2>{site.breadth.heading}</h2>
-        </div>
-        <div class="grid-rule">
-          {site.breadth.items.map((i) => (
-            <div>
-              {i.icon && <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={i.icon} />}
-              <h3>{i.title}</h3>
-              <p>{i.text}</p>
-            </div>
-          ))}
-        </div>
-        {site.stack && (
-          <div class="stack">
-            <h3>{site.stack.heading}</h3>
-            <div class="stack-groups">
-              {site.stack.groups.map((g) => (
-                <div>
-                  <div class="stack-title">{g.title}</div>
-                  <p class="muted">{g.note}</p>
-                  <ul class="chips">{g.items.map((x) => <li>{x}</li>)}</ul>
-                </div>
-              ))}
-            </div>
+        <div class="journey-head">
+          <div class="head">
+            <div class="label">{site.journey.label}</div>
+            <h2>{site.journey.heading}</h2>
+            <p class="muted">{site.journey.intro}</p>
           </div>
-        )}
+          <dl class="about-facts">
+            {site.journey.about.map((f) => (
+              <div><dd>{f.value}</dd><dt>{f.label}</dt></div>
+            ))}
+          </dl>
+        </div>
+
+        <figure class="route" aria-hidden="true">
+          <svg viewBox="0 0 1100 380">
+            <g class="route-dim">
+              <line x1={X(2019.95)} y1="18" x2={X(2019.95)} y2="230" class="ext" />
+              <line x1={X(2026.72)} y1="18" x2={X(2026.72)} y2="80" class="ext" />
+              <line x1={X(2019.95) + 2} y1="22" x2={X(2026.72) - 2} y2="22" />
+              <path d={`M${X(2019.95)} 22 l18 -7 v14 z M${X(2026.72)} 22 l-18 -7 v14 z`} class="arrow" />
+              <rect x={(X(2019.95) + X(2026.72)) / 2 - 170} y="6" width="340" height="32" class="dim-bg" />
+              <text x={(X(2019.95) + X(2026.72)) / 2} y="30" text-anchor="middle">Seven years, three pivots</text>
+            </g>
+            <g class="route-axis">
+              <line x1="20" y1="324" x2="1080" y2="324" />
+              {years.map((y) => (
+                <g>
+                  <line x1={X(y)} y1="316" x2={X(y)} y2="332" />
+                  <text x={X(y)} y="358" text-anchor="middle">{y}</text>
+                </g>
+              ))}
+            </g>
+            <polyline class="route-halo" points={pts.map((p) => `${X(p.t)},${p.y}`).join(' ')} />
+            <polyline class="route-line" points={pts.map((p) => `${X(p.t)},${p.y}`).join(' ')} pathLength="1" />
+            {tags.map((g, i) => (
+              <g class={`tag ${g.kind || ''}`} style={`--d:${1.1 + i * 0.12}s`}>
+                <line x1={g.x0} y1={g.ny} x2={g.ax} y2={g.ay} class="leader" />
+                <rect x={g.x} y={g.y} width={g.w} height={g.h} rx="3" />
+                <text x={g.x + 16} y={g.y + (g.sub ? 22 : 21)} class="t1">{g.title}</text>
+                {g.sub && <text x={g.x + 16} y={g.y + 41} class="t2">{g.sub}</text>}
+              </g>
+            ))}
+            {pts.filter((p) => p.title || p.n).map((p) => (
+              <g class={`node ${p.kind || ''}`}>
+                <circle cx={X(p.t)} cy={p.y} r={p.n ? 15 : 9} />
+                {p.n && <text x={X(p.t)} y={p.y + 6} text-anchor="middle">{p.n}</text>}
+              </g>
+            ))}
+          </svg>
+          <figcaption>{site.journey.caption}</figcaption>
+        </figure>
+
+        <ol class="steps2">
+          {site.journey.items.map((i) => (
+            <li class={i.kind}>
+              <span class="node2" aria-hidden="true">{i.n || ''}</span>
+              <div class="when">{i.when}</div>
+              <div>
+                <h3>{i.title}</h3>
+                <p>{i.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p class="steps-cap">{site.journey.caption}</p>
       </div>
     </section>
 
-    <section class="section alt" id="how">
+    <!-- 6. A founder does every job -->
+    <section class="section alt" id="breadth">
+      <div class="wrap">
+        <div class="head"><h2>{site.breadth.heading}</h2></div>
+        <div class="breadth">
+          {site.breadth.items.map((i) => (
+            <div class="card">
+              <div class="b-head">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={i.icon} />
+                <h3>{i.title}</h3>
+              </div>
+              <ul class="ticks">{i.points.map((p) => <li>{p}</li>)}</ul>
+            </div>
+          ))}
+        </div>
+        <div class="stack">
+          <h3>{site.stack.heading}</h3>
+          <div class="stack-groups">
+            {site.stack.groups.map((g) => (
+              <div>
+                <div class="stack-title">{g.title}</div>
+                <p class="muted">{g.note}</p>
+                <ul class="chips">{g.items.map((x) => <li>{x}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. How I work -->
+    <section class="section" id="how">
       <div class="wrap">
         <div class="head">
           <h2>{site.how.heading}</h2>
           <p class="muted">{site.how.intro}</p>
         </div>
-        <div class="how-stats">
+        <div class="stat-cards">
           {site.how.stats.map((s) => (
-            <div><div class="value">{s.value}</div><div class="caption">{s.label}</div></div>
+            <div class="card stat"><div class="value">{s.value}</div><div class="caption">{s.label}</div></div>
           ))}
         </div>
-        <div class="points how-points">
+        <div class="stories">
           {site.how.items.map((i) => (
             <div>
               <h3>{i.title}</h3>
@@ -223,60 +272,94 @@ const tags = pts.filter((p) => p.title).map((p) => {
       </div>
     </section>
 
-    <section class="section dark" id="now">
-      <div class="wrap split">
-        <div class="side">
+    <!-- 8. I still build -->
+    <section class="section dark" id="build">
+      <div class="wrap">
+        <div class="head">
           <h2>{site.now.heading}</h2>
           <p class="muted">{site.now.intro}</p>
         </div>
-        <div class="main now-list">
+        <div class="cards3">
           {site.now.items.map((i) => (
-            <div>
+            <div class="card build">
+              <span class="pill on-dark">{i.status}</span>
               <h3>{i.title}</h3>
               <p>{i.text}</p>
-              <div class="tools">{i.tools.replaceAll(' · ', ', ')}</div>
-              {i.link && <a class="code-link" href={i.link} target="_blank" rel="noopener noreferrer">{i.linkLabel}</a>}
+              <ul class="chips small">{i.tools.split(' · ').map((t) => <li>{t}</li>)}</ul>
+              {i.link && <a class="more" href={i.link} target="_blank" rel="noopener noreferrer">{i.linkLabel} →</a>}
             </div>
           ))}
         </div>
       </div>
     </section>
 
+    <!-- 9. Lessons -->
     <section class="section" id="lessons">
       <div class="wrap">
-        <div class="head">
-          <h2>{site.lessons.heading}</h2>
-        </div>
-        <div class="points">
+        <div class="head"><h2>{site.lessons.heading}</h2></div>
+        <ol class="lessons">
           {site.lessons.items.map((i, n) => (
-            <div>
-              <div class="n" aria-hidden="true">Note {n + 1}</div>
-              <h3>{i.title}</h3>
-              <p>{i.text}</p>
-            </div>
+            <li>
+              <span class="n" aria-hidden="true">{String(n + 1).padStart(2, '0')}</span>
+              <div>
+                <h3>{i.title}</h3>
+                <p>{i.text}</p>
+              </div>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
+
+    <!-- Testimonials: empty slots show a placeholder until real quotes are supplied -->
+    {site.testimonials.show && (
+      <section class="section alt" id="quotes">
+        <div class="wrap">
+          <div class="head"><h2>{site.testimonials.heading}</h2></div>
+          <div class="cards3">
+            {site.testimonials.items.map((t) => (
+              t.quote ? (
+                <figure class="card quote">
+                  <blockquote>“{t.quote}”</blockquote>
+                  <figcaption>{t.name}{t.name && t.role ? ', ' : ''}{t.role}</figcaption>
+                </figure>
+              ) : (
+                <div class="card quote empty">
+                  <p>Quote to be supplied by Manfred</p>
+                  <span>{t.role}</span>
+                </div>
+              )
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
   </main>
 
+  <!-- 10. Contact -->
   <footer class="site-footer" id="contact">
     <div class="wrap">
       <div class="cta">
         <div>
           <h2>{site.contact.heading}</h2>
+          <p class="fast">{site.contact.fast}</p>
           <p>{site.contact.text}</p>
         </div>
         <div class="btn-row">
-          <a class="btn primary" href={`mailto:${site.email}`}>Email me</a>
-          <a class="btn outline" href={cvHref} {...cvTarget}>{cvLabel}</a>
+          <a class="btn light" href={mail}>{site.email}</a>
+          <a class="btn ghost" href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn ghost" href={cvHref} {...cvTarget}>{cvLabel}</a>
         </div>
       </div>
       <div class="base">
-        <div>{site.name}, London</div>
+        <div>
+          <strong>{site.name}</strong><br />
+          {site.footer.tagline}
+        </div>
         <div class="links">
-          <a href={`mailto:${site.email}`}>{site.email}</a>
+          <a href={mail}>{site.email}</a>
           <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span>© 2026 {site.name}</span>
         </div>
       </div>
     </div>
