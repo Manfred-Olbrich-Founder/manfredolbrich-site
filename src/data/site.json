@@ -12,7 +12,7 @@
     "caption": "Manfred Olbrich, London"
   },
   "facts": [
-    { "value": "7 years", "label": "founder & CEO" },
+    { "value": "7 years", "label": "founder & CEO, running it on my own" },
     { "value": "5,000+", "label": "families supported" },
     { "value": "96%", "label": "parent satisfaction" },
     { "value": "£1.6m", "label": "raised in equity and debt" }
@@ -47,7 +47,7 @@
   "journey": {
     "label": "About me",
     "heading": "Engineer, tutor, founder.",
-    "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and ran a company for seven years: the idea, the launch, three pivots, fundraising, growth and handover.",
+    "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and ran a company on my own for seven years: the idea, the launch, three pivots, fundraising, growth and handover.",
     "about": [
       { "value": "£500k", "label": "peak annual revenue" },
       { "value": "18", "label": "peak team, across three countries" }
