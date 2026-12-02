@@ -233,6 +233,7 @@
         "title": "Hands-on, in daily use",
         "note": "Tools I build and run myself.",
         "items": [
+          "Claude API",
           "Gemini API",
           "Google AI Studio",
           "Google Apps Script",
@@ -294,7 +295,7 @@
       {
         "title": "Post-lesson workflow",
         "text": "A lesson transcript becomes a summary, a filed record, a tracker update and a draft email to parents, with no manual steps.",
-        "tools": "Google Apps Script · Gemini API · Google Meet",
+        "tools": "Google Apps Script · Claude API · Google Meet",
         "status": "In daily use",
         "link": "https://github.com/Manfred-Olbrich-Founder/post-lesson-workflow",
         "linkLabel": "See the code on GitHub"
@@ -302,8 +303,10 @@
       {
         "title": "Voice-note agent",
         "text": "I speak a thought; it files the note and creates dated tasks in my task manager.",
-        "tools": "Gemini API · ClickUp · Claude Code",
-        "status": "In daily use"
+        "tools": "Claude API · Gemini API · ClickUp · Claude Code",
+        "status": "In daily use",
+        "link": "https://github.com/Manfred-Olbrich-Founder/voice-note-agent",
+        "linkLabel": "See the code on GitHub"
       },
       {
         "title": "This website",
