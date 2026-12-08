@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import site from '../../data/site.json';
 import Illustration from '../../components/Illustration.astro';
+import Header from '../../components/Header.astro';
 
 export async function getStaticPaths() {
   const studies = (await getCollection('case-studies')).sort((a, b) => a.data.order - b.data.order);
@@ -26,17 +27,9 @@ const rich = (t: string) =>
 ---
 
 <Base title={`${d.title} — Manfred Olbrich`} description={d.summary}>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">{site.name}</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="/#work">← All case studies</a>
-        <a class="btn dark" href={`mailto:${site.email}`}>Talk to me</a>
-      </nav>
-    </div>
-  </header>
+  <Header current="work" />
 
-  <main>
+  <main id="main">
     <section class="hero case">
       <div class="wrap">
         <div class="tag-row">
@@ -191,9 +184,20 @@ const rich = (t: string) =>
         </div>
       </section>
     )}
+    <section class="section alt">
+      <div class="wrap in-person">
+        <div class="label">More in person</div>
+        <h2>There is more to this story.</h2>
+        <p>This is a short version. I am happy to talk through the details, the trade-offs and what I learned in a conversation.</p>
+        <div class="btn-row">
+          <a class="btn primary" href={`mailto:${site.email}`}>Talk to me</a>
+          <a class="btn outline" href="/work/">Back to my work</a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer case">
+  <footer class="site-footer case" id="contact">
     <div class="wrap">
       <div class="next">
         <div>
@@ -201,7 +205,7 @@ const rich = (t: string) =>
           <a class="title" href={`/case-studies/${next.id}/`}>{next.data.title} →</a>
         </div>
         <div class="btn-row">
-          <a class="btn outline" href="/#work">All case studies</a>
+          <a class="btn outline" href="/work/">All work</a>
           <a class="btn primary" href={`mailto:${site.email}`}>Talk to me</a>
         </div>
       </div>

@@ -507,3 +507,61 @@ h3 { font-size: 23px; line-height: 1.18; font-weight: 600; color: var(--ink); }
   .site-footer .btn-row .btn { width: 100%; text-align: center; }
   .hero2 .btn-row .btn { flex: 1 1 auto; text-align: center; }
 }
+
+/* =========================================================
+   December 2026, round 2: tabs and fuller writing
+   ========================================================= */
+/* Tab bar: stays at the top on every screen; scrolls sideways on narrow phones */
+.tabs-header { position: sticky; top: 0; z-index: 20; }
+.tabs-header .wrap { flex-wrap: wrap; gap: 6px 24px; }
+.tabs { display: flex; gap: 4px; align-items: center; font-family: var(--cond); font-size: 18px; font-weight: 600;
+  overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs a { flex: none; text-decoration: none; color: var(--graphite); padding: 9px 14px; border-radius: 999px; white-space: nowrap; }
+.tabs a:hover { color: var(--pen); }
+.tabs a[aria-current="page"] { background: var(--ink); color: #fff; }
+.tabs .tab-cta { color: var(--pen); text-decoration: underline; }
+
+/* Pages that start with a heading rather than the dark hero */
+.page-top > .wrap { padding-top: 88px; }
+.page-top h1 { font-size: clamp(38px, 4.4vw, 58px); line-height: 1.04; }
+
+/* Longer reading text: one comfortable column */
+.prose-block { display: flex; flex-direction: column; gap: 20px; max-width: 760px; }
+.prose-block h1, .prose-block h2 { margin-bottom: 8px; }
+.prose-block p { font-size: 19.5px; line-height: 1.7; text-wrap: pretty; }
+.more-link { font-family: var(--cond); font-weight: 600; font-size: 20px; color: var(--pen); text-decoration: none; margin-top: 6px; }
+.more-link:hover { text-decoration: underline; }
+.more-note { margin-top: 48px; font-size: 19px; color: var(--muted); }
+.more-note a { font-family: var(--cond); font-weight: 600; color: var(--pen); text-decoration: none; white-space: nowrap; }
+
+/* Lessons written out in full: one column so the paragraphs read well */
+.lessons.full { grid-template-columns: 1fr; max-width: 860px; }
+.lessons.full li { padding: 28px 0; }
+.lessons.full h3 { font-size: 25px; margin-bottom: 8px; }
+.lessons.full p { font-size: 18.5px; line-height: 1.7; color: var(--graphite); }
+
+/* Founder jobs: one plain sentence each */
+.b-text { font-size: 17px; line-height: 1.55; color: var(--muted); }
+
+/* "Next" link at the foot of a tab */
+.next-tab > .wrap { padding-top: 56px; padding-bottom: 56px; }
+.next-card { display: inline-flex; flex-direction: column; gap: 4px; text-decoration: none; }
+.next-card .k { color: var(--muted); }
+.next-title { font-family: var(--cond); font-size: clamp(28px, 3vw, 40px); font-weight: 600; color: var(--ink); }
+.next-card:hover .next-title { color: var(--pen); }
+
+/* "More in person" note at the end of a case study */
+.in-person { max-width: 760px; display: flex; flex-direction: column; gap: 16px; }
+.in-person p { font-size: 20px; line-height: 1.6; }
+
+@media (max-width: 640px) {
+  .tabs-header { position: sticky; }
+  .tabs-header .wrap { flex-wrap: wrap; padding-top: 10px; padding-bottom: 8px; }
+  .tabs { width: 100%; margin: 0 -8px; font-size: 17px; }
+  .tabs a { padding: 8px 12px; }
+  .page-top > .wrap { padding-top: 56px; }
+  .prose-block p { font-size: 18px; }
+  .lessons.full p { font-size: 17.5px; }
+}
+@media (max-width: 480px) { .tabs .tab-cta { display: none; } }

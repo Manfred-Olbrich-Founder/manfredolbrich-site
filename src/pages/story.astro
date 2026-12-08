@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Contact from '../components/Contact.astro';
+import site from '../data/site.json';
+
+// The journey line: a drawing of direction, not data. Wide screens only; the list below it is the readable version.
+const X = (y: number) => 44 + (y - 2019) * 132;
+const years = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026];
+type P = { t: number; y: number; n?: string; title?: string; sub?: string; side?: 'l' | 'r'; ty?: number; kind?: string };
+const pts: P[] = [
+  { t: 2019.95, y: 230, title: 'Founded', sub: 'December 2019', side: 'r', ty: 158 },
+  { t: 2021.5, y: 230 },
+  { t: 2021.9, y: 230, n: '1', title: 'Pivot 1', sub: 'We find the students', side: 'r', ty: 252, kind: 'pivot' },
+  { t: 2023.05, y: 130, n: '2', title: 'Pivot 2', sub: 'One-to-one first', side: 'l', ty: 60, kind: 'pivot' },
+  { t: 2024.05, y: 190, title: 'A team of one again', side: 'l', ty: 214 },
+  { t: 2025.05, y: 176, n: '3', title: 'Pivot 3', sub: 'Managed tutoring with AI', side: 'r', ty: 206, kind: 'pivot' },
+  { t: 2026.72, y: 80, title: 'BrightPath live', sub: 'Handed over, Sept 2026', side: 'l', ty: 36, kind: 'end' },
+];
+const tags = pts.filter((p) => p.title).map((p) => {
+  const w = Math.round(Math.max(p.title!.length * 8.8, (p.sub || '').length * 7.4) + 32);
+  const h = p.sub ? 50 : 32;
+  const x0 = X(p.t);
+  const x = p.side === 'r' ? x0 + 20 : x0 - 20 - w;
+  const y = p.ty!;
+  const ax = p.side === 'r' ? x : x + w;
+  const ay = y + h / 2;
+  return { ...p, ny: p.y, w, h, x, y, x0, ax, ay };
+});
+const dimText = 'Seven years as solo founder and CEO';
+const mid = (X(2019.95) + X(2026.72)) / 2;
+---
+
+<Base
+  title="My story — Manfred Olbrich"
+  description="Why I left engineering, how tutoring led me to found LessonWise, and the seven years that followed."
+>
+  <Header current="story" />
+
+  <main id="main">
+    <!-- 1. Why I started LessonWise -->
+    <section class="section page-top" id="why">
+      <div class="wrap prose-block">
+        <div class="label">{site.story.label}</div>
+        <h1>{site.story.heading}</h1>
+        {site.story.paragraphs.map((p) => <p>{p}</p>)}
+      </div>
+    </section>
+
+    <!-- 2. The seven years -->
+    <section class="section alt" id="journey">
+      <div class="wrap">
+        <div class="head">
+          <div class="label">{site.journey.label}</div>
+          <h2>{site.journey.heading}</h2>
+          <p class="muted">{site.journey.intro}</p>
+        </div>
+
+        <figure class="route" aria-hidden="true">
+          <svg viewBox="0 0 1100 380">
+            <g class="route-dim">
+              <line x1={X(2019.95)} y1="18" x2={X(2019.95)} y2="230" class="ext" />
+              <line x1={X(2026.72)} y1="18" x2={X(2026.72)} y2="80" class="ext" />
+              <line x1={X(2019.95) + 2} y1="22" x2={X(2026.72) - 2} y2="22" />
+              <path d={`M${X(2019.95)} 22 l18 -7 v14 z M${X(2026.72)} 22 l-18 -7 v14 z`} class="arrow" />
+              <rect x={mid - 200} y="6" width="400" height="32" class="dim-bg" />
+              <text x={mid} y="30" text-anchor="middle">{dimText}</text>
+            </g>
+            <g class="route-axis">
+              <line x1="20" y1="324" x2="1080" y2="324" />
+              {years.map((y) => (
+                <g>
+                  <line x1={X(y)} y1="316" x2={X(y)} y2="332" />
+                  <text x={X(y)} y="358" text-anchor="middle">{y}</text>
+                </g>
+              ))}
+            </g>
+            <polyline class="route-halo" points={pts.map((p) => `${X(p.t)},${p.y}`).join(' ')} />
+            <polyline class="route-line" points={pts.map((p) => `${X(p.t)},${p.y}`).join(' ')} pathLength="1" />
+            {tags.map((g, i) => (
+              <g class={`tag ${g.kind || ''}`} style={`--d:${1.1 + i * 0.12}s`}>
+                <line x1={g.x0} y1={g.ny} x2={g.ax} y2={g.ay} class="leader" />
+                <rect x={g.x} y={g.y} width={g.w} height={g.h} rx="3" />
+                <text x={g.x + 16} y={g.y + (g.sub ? 22 : 21)} class="t1">{g.title}</text>
+                {g.sub && <text x={g.x + 16} y={g.y + 41} class="t2">{g.sub}</text>}
+              </g>
+            ))}
+            {pts.filter((p) => p.title || p.n).map((p) => (
+              <g class={`node ${p.kind || ''}`}>
+                <circle cx={X(p.t)} cy={p.y} r={p.n ? 15 : 9} />
+                {p.n && <text x={X(p.t)} y={p.y + 6} text-anchor="middle">{p.n}</text>}
+              </g>
+            ))}
+          </svg>
+          <figcaption>{site.journey.caption}</figcaption>
+        </figure>
+
+        <ol class="steps2">
+          {site.journey.items.map((i) => (
+            <li class={i.kind}>
+              <span class="node2" aria-hidden="true">{i.n || ''}</span>
+              <div class="when">{i.when}</div>
+              <div>
+                <h3>{i.title}</h3>
+                <p>{i.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+        <p class="steps-cap">{site.journey.caption}</p>
+      </div>
+    </section>
+
+    <section class="section next-tab">
+      <div class="wrap">
+        <a class="next-card" href="/leadership/">
+          <span class="k">Next</span>
+          <span class="next-title">How I lead →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Contact />
+</Base>

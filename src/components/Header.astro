@@ -1,0 +1,19 @@
+---
+// The site header with the tab bar. `current` is the id of the active tab (see "tabs" in site.json).
+import site from '../data/site.json';
+interface Props { current?: string }
+const { current } = Astro.props;
+---
+
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header tabs-header">
+  <div class="wrap">
+    <a class="brand" href="/">{site.name}</a>
+    <nav class="tabs" aria-label="Main">
+      {site.tabs.map((t) => (
+        <a href={t.href} aria-current={t.id === current ? 'page' : undefined}>{t.label}</a>
+      ))}
+      <a class="tab-cta" href="#contact">Talk to me</a>
+    </nav>
+  </div>
+</header>

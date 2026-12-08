@@ -45,7 +45,7 @@ steps:
     - title: "Three records update at once"
       text: "The credit is used, the parent is told, and the lesson lands on the tutor's invoice."
 decisions:
-  heading: "Five calls I made, and why."
+  heading: "Three calls I made, and why."
   items:
     - title: "Sell a weekly rhythm, not a pile of credits"
       text: "Families think “maths every Tuesday at five”, not “four credits a month”. So the plan is shown as a weekly rhythm, and the credit maths runs underneath."
@@ -53,27 +53,6 @@ decisions:
       text: "Billing is monthly, but some months have five Tuesdays. I ruled that the system may go one lesson into the negative and settle it at the next payment. The parent never sees a warning, and the child never misses a lesson over an accounting quirk."
     - title: "A lesson counts only when three signals agree"
       text: "It lasted at least 20 minutes, the assigned tutor was present, and the student spoke, confirmed from the transcript. If any signal is missing, the lesson is flagged for a person to decide. No credit is taken on a guess."
-    - title: "One event, one source of truth"
-      text: "A confirmed lesson updates the family's credits and the tutor's invoice in the same step. At month end each tutor gets a single invoice, and the bulk payment file must match the invoices to the penny."
-    - title: "Nothing is ever deleted"
-      text: "The ledger only grows. A mistake is reversed with a logged reason, never erased, so every balance can be explained to a parent or an auditor."
-extra:
-  label: "Real life"
-  heading: "The edge cases are the product."
-  intro: "A subscription is easy on paper. I wrote a rule for each way a real family breaks it."
-  items:
-    - title: "A child is ill"
-      text: "Skip or move the lesson. The credit is kept and the weekly rhythm carries on."
-    - title: "Exams are coming"
-      text: "Add extra lessons for a fixed period, without changing the whole plan."
-    - title: "Extras become a habit"
-      text: "Two months of add-ons in a row prompts the account manager to offer a better-value plan."
-    - title: "A payment fails"
-      text: "Upcoming lessons are held. A person can grant a grace period; the system never does it alone."
-    - title: "Credits go unused"
-      text: "They roll over for two billing cycles, and the parent is warned a week before any expire."
-    - title: "A family leaves"
-      text: "The notice month squares the account: lessons taken against lessons paid, so it closes fairly."
 result:
   heading: "Everyone can now answer the question."
   items:

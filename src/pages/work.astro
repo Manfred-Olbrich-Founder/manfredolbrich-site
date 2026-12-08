@@ -1,0 +1,104 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Contact from '../components/Contact.astro';
+import site from '../data/site.json';
+
+const studies = (await getCollection('case-studies')).sort((a, b) => a.data.order - b.data.order);
+// Short version of the problem for the card: whole sentences, stopping once it says enough (about 70 characters).
+const first = (t: string) => {
+  const parts = t.match(/[^.!?]+[.!?]+(\s|$)/g) ?? [t];
+  let out = '';
+  for (const p of parts) { out += p; if (out.length >= 70) break; }
+  return out.trim();
+};
+---
+
+<Base
+  title="Work — Manfred Olbrich"
+  description="Three projects I led at LessonWise, and the AI tools I build and use every day."
+>
+  <Header current="work" />
+
+  <main id="main">
+    <!-- 1. Case studies -->
+    <section class="section page-top" id="work">
+      <div class="wrap">
+        <div class="head">
+          <h1>{site.work.heading}</h1>
+          <p class="muted">{site.work.intro}</p>
+        </div>
+        <ol class="cases">
+          {studies.map((s) => (
+            <li class="card case-card">
+              <div class="case-top">
+                <span class="code">{s.data.code}</span>
+                <span class="pill">{s.data.status}</span>
+              </div>
+              <h3><a href={`/case-studies/${s.id}/`}>{s.data.title}</a></h3>
+              <div class="case-body">
+                <div class="case-cols">
+                  <div>
+                    <div class="k">Problem</div>
+                    <p>{first(s.data.card.problem)}</p>
+                  </div>
+                  <div>
+                    <div class="k">What I did</div>
+                    <p>{s.data.card.action}</p>
+                  </div>
+                </div>
+                <div class="case-result">
+                  <div class="k">Result</div>
+                  <p class="big">{s.data.card.headline || s.data.card.result}</p>
+                </div>
+              </div>
+              <a class="more" href={`/case-studies/${s.id}/`} aria-label={`Read more: ${s.data.title}`}>Read more →</a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+
+    <!-- 2. What I am building now -->
+    <section class="section dark" id="build">
+      <div class="wrap">
+        <div class="head">
+          <h2>{site.now.heading}</h2>
+          <p class="muted">{site.now.intro}</p>
+        </div>
+        <div class="cards3">
+          {site.now.items.map((i) => (
+            <div class="card build">
+              <span class="pill on-dark">{i.status}</span>
+              <h3>{i.title}</h3>
+              <p>{i.text}</p>
+              <ul class="chips small">{i.tools.split(' · ').map((t) => <li>{t}</li>)}</ul>
+              {i.link && <a class="more" href={i.link} target="_blank" rel="noopener noreferrer">{i.linkLabel} →</a>}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Technology -->
+    <section class="section alt" id="stack">
+      <div class="wrap">
+        <div class="stack">
+          <h3>{site.stack.heading}</h3>
+          <div class="stack-groups">
+            {site.stack.groups.map((g) => (
+              <div>
+                <div class="stack-title">{g.title}</div>
+                <p class="muted">{g.note}</p>
+                <ul class="chips">{g.items.map((x) => <li>{x}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Contact />
+</Base>

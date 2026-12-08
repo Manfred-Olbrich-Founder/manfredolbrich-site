@@ -1,0 +1,36 @@
+---
+// The "Let's talk" footer shown at the bottom of every tab.
+import site from '../data/site.json';
+const mail = `mailto:${site.email}`;
+const cvHref = site.cv || `mailto:${site.email}?subject=CV%20request`;
+const cvTarget = site.cv ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+const cvLabel = site.cv ? 'See my CV' : 'Request my CV';
+---
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>{site.contact.heading}</h2>
+        <p class="fast">{site.contact.fast}</p>
+        <p>{site.contact.text}</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn light" href={mail}>{site.email}</a>
+        <a class="btn ghost" href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn ghost" href={cvHref} {...cvTarget}>{cvLabel}</a>
+      </div>
+    </div>
+    <div class="base">
+      <div>
+        <strong>{site.name}</strong><br />
+        {site.footer.tagline}
+      </div>
+      <div class="links">
+        <a href={mail}>{site.email}</a>
+        <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span>© 2026 {site.name}</span>
+      </div>
+    </div>
+  </div>
+</footer>

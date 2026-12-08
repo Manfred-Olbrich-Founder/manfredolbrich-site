@@ -45,7 +45,7 @@ steps:
     - title: "The parent sees progress"
       text: "One page updates each month, with an email to say it is ready."
 decisions:
-  heading: "Six calls I made, and why."
+  heading: "Three calls I made, and why."
   items:
     - title: "AI drafts, a person decides"
       text: "This is a report about a child, read by their parent. Nothing reaches a family until the tutor who taught the lessons has confirmed it. The AI saves the tutor's time; it does not replace their judgement."
@@ -53,25 +53,6 @@ decisions:
       text: "I gave engineers three targets to test against: how often the model invents something, how often it agrees with a human reviewer, and how fast it responds. Without those, “it seems fine” becomes the standard."
     - title: "Fix the starting line"
       text: "The month-one baseline never changes. Every later month is measured against it, so progress means the same thing in month two and month ten."
-    - title: "A published month cannot be edited"
-      text: "Each monthly update is stored as its own snapshot. A correction goes back through the tutor's approval; nobody can quietly rewrite history."
-    - title: "A summary a parent can read in a minute"
-      text: "When AI could summarise each lesson, I set the format: what happened in two or three sentences, each topic marked as new, reinforced or checked, engagement described in words, not made-up scores, and what the tutor and parent should do next."
-    - title: "Children's data gets the strictest rule"
-      text: "A parent sees their own child and nobody else, enforced on every page. I wrote the access and data-protection rules into the specification itself."
-extra:
-  label: "What the parent sees"
-  heading: "One page, four answers."
-  intro: "Written for a parent, not a teacher. In the first weeks some sections have no data yet. Instead of an empty box, each one explains what it will show and when it will fill in."
-  items:
-    - title: "Which gaps are closing?"
-      text: "Each weak topic has a bar showing where the child started and where they are now."
-    - title: "How far from the goal?"
-      text: "Starting grade, current grade and target grade on one scale."
-    - title: "How do they work?"
-      text: "Tutor ratings for independent learning and attitude, tracked month by month."
-    - title: "What happens next?"
-      text: "The tutor's report in plain prose: what was covered, what to work on, and next month's plan."
 result:
   heading: "A full day became two hours."
   items:

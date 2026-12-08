@@ -14,11 +14,11 @@ Manfred is bound by confidentiality and non-disparagement terms with his former 
 
 ## Writing style
 
-Plain, short sentences in British English. First person. No jargon a parent or recruiter would not know. Each case study follows the same shape: problem, how it works, decisions, result.
+British English, first person, in full and professional sentences (Manfred is a senior leader, not a junior builder: avoid clipped shorthand and trendy phrasing). Tell the human story, not only the numbers. No jargon a parent or recruiter would not know. Keep case studies short and leave detail for interviews. Each case study follows the same shape: problem, how it works, decisions, result.
 
 ## Structure
 
-- Home page text: `src/data/site.json`
+- The site has four tabs, each its own page: Home (`src/pages/index.astro`), My story (`story.astro`), How I lead (`leadership.astro`) and Work (`work.astro`). All their text is in `src/data/site.json`; the tab list is `tabs` there.
 - Case studies: `src/content/case-studies/*.md` (all content is in the frontmatter; the schema is in `src/content.config.ts`)
 - Styles: `src/styles/global.css` (design tokens are CSS variables at the top)
 - `"live": false` in `site.json` keeps the site out of search engines. Do not change it unless he asks.

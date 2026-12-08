@@ -1,0 +1,98 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Contact from '../components/Contact.astro';
+import site from '../data/site.json';
+const L = site.leadership;
+---
+
+<Base
+  title="How I lead — Manfred Olbrich"
+  description="How I led a team of 18 across three countries as a solo founder, and the jobs a founder ends up doing."
+>
+  <Header current="lead" />
+
+  <main id="main">
+    <!-- 1. How I led the team -->
+    <section class="section page-top" id="lead">
+      <div class="wrap">
+        <div class="journey-head">
+          <div class="head">
+            <div class="label">{L.label}</div>
+            <h1>{L.heading}</h1>
+            <p class="muted">{L.intro}</p>
+          </div>
+          <dl class="about-facts">
+            {L.facts.map((f) => (
+              <div><dd>{f.value}</dd><dt>{f.label}</dt></div>
+            ))}
+          </dl>
+        </div>
+        <div class="stories">
+          {L.items.map((i) => (
+            <div>
+              <h3>{i.title}</h3>
+              <p>{i.text}</p>
+            </div>
+          ))}
+        </div>
+        <p class="more-note">{L.more} <a href={L.moreLink}>{L.moreLabel} →</a></p>
+      </div>
+    </section>
+
+    <!-- 2. A founder does every job -->
+    <section class="section alt" id="breadth">
+      <div class="wrap">
+        <div class="head">
+          <h2>{site.breadth.heading}</h2>
+          <p class="muted">{site.breadth.intro}</p>
+        </div>
+        <div class="breadth">
+          {site.breadth.items.map((i) => (
+            <div class="card">
+              <div class="b-head">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={i.icon} />
+                <h3>{i.title}</h3>
+              </div>
+              {i.points.map((p) => <p class="b-text">{p}</p>)}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. How I work -->
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="head">
+          <h2>{site.how.heading}</h2>
+          <p class="muted">{site.how.intro}</p>
+        </div>
+        <div class="stat-cards">
+          {site.how.stats.map((s) => (
+            <div class="card stat"><div class="value">{s.value}</div><div class="caption">{s.label}</div></div>
+          ))}
+        </div>
+        <div class="stories">
+          {site.how.items.map((i) => (
+            <div>
+              <h3>{i.title}</h3>
+              <p>{i.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section next-tab alt">
+      <div class="wrap">
+        <a class="next-card" href="/work/">
+          <span class="k">Next</span>
+          <span class="next-title">Work →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Contact />
+</Base>

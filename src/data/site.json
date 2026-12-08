@@ -4,209 +4,295 @@
   "email": "hello@manfredolbrich.com",
   "linkedin": "https://www.linkedin.com/in/manfred-olbrich-98b032b6",
   "cv": "/Manfred_Olbrich_CV.pdf",
+  "tabs": [
+    { "id": "home", "label": "Home", "href": "/" },
+    { "id": "story", "label": "My story", "href": "/story/" },
+    { "id": "lead", "label": "How I lead", "href": "/leadership/" },
+    { "id": "work", "label": "Work", "href": "/work/" }
+  ],
   "hero": {
     "label": "Founder & former CEO, LessonWise (now Alucea)",
-    "headline": "I spent seven years building an AI-augmented tutoring platform from the ground up.",
-    "sub": "5,000+ families, 96% parent satisfaction, £500k peak revenue, £1.6m raised. Run on my own.",
-    "ask": "Looking for a Forward Deployed Engineer / AI deployment role.",
+    "headline": "For seven years I founded and led an education company, from an idea on paper to an AI-powered platform.",
+    "sub": "I conceived, built and led LessonWise as a solo founder, all the way through to its handover. Along the way I raised £1.6m, led a team of 18 across three countries and supported more than 5,000 families.",
+    "ask": "Open to my next opportunity.",
     "caption": "Manfred Olbrich, London"
   },
+  "intro": {
+    "label": "In brief",
+    "heading": "Engineer by training, teacher by vocation, founder by choice.",
+    "paragraphs": [
+      "I am from Venezuela. I trained as a mechanical engineer and spent four years designing drilling systems in Germany. Then I left to travel around the world on my own, came to London to study music, and found my vocation almost by accident: teaching maths.",
+      "Over the years I watched tutoring change young people's lives. They became more confident, their grades rose and better universities opened their doors to them. I wanted far more children to have that, so in 2019 I founded LessonWise. I led it for seven years, through three changes of direction, and handed it over in September 2026. It continues today as Alucea."
+    ],
+    "link": "/story/",
+    "linkLabel": "Read my story"
+  },
   "facts": [
-    {
-      "value": "7 years",
-      "label": "founder & CEO, running it on my own"
-    },
-    {
-      "value": "5,000+",
-      "label": "families supported"
-    },
-    {
-      "value": "96%",
-      "label": "parent satisfaction"
-    },
-    {
-      "value": "£1.6m",
-      "label": "raised in equity and debt"
-    }
+    { "value": "7 years", "label": "as solo founder and CEO" },
+    { "value": "5,000+", "label": "families supported" },
+    { "value": "96%", "label": "parent satisfaction" },
+    { "value": "£1.6m", "label": "raised in equity and debt" }
   ],
-  "offer": {
-    "heading": "What I do now.",
+  "explore": {
+    "heading": "Find out more.",
     "items": [
       {
-        "title": "AI product & deployment",
-        "text": "I take AI from idea to daily use, with a person checking the output. BrightPath's lesson analysis is live with families.",
-        "link": "#work",
-        "linkLabel": "See the case studies"
+        "title": "My story",
+        "text": "Why I left engineering, how tutoring led me to found a company, and the seven years that followed.",
+        "href": "/story/"
       },
       {
-        "title": "Startup advisory",
-        "text": "Seven years of founder work: product, fundraising, hiring, sales and operations. I help founders with the same.",
-        "link": "#breadth",
+        "title": "How I lead",
+        "text": "How I ran a team of 18 across three countries, and what a founder ends up doing.",
+        "href": "/leadership/"
+      },
+      {
+        "title": "Work",
+        "text": "Three projects I led, and the AI tools I build and use every day.",
+        "href": "/work/"
+      }
+    ]
+  },
+  "offer": {
+    "heading": "What I do now.",
+    "intro": "A few of the things I am doing at the moment. I am happy to talk about any of them in more depth.",
+    "items": [
+      {
+        "title": "AI product and deployment",
+        "text": "I take AI from an idea to something people rely on every day, with a person checking what it produces.",
+        "link": "/work/",
+        "linkLabel": "See my work"
+      },
+      {
+        "title": "Advising founders",
+        "text": "Seven years of founding taught me product, fundraising, hiring, sales and operations. I help other founders with the same.",
+        "link": "/leadership/#breadth",
         "linkLabel": "What a founder does"
       },
       {
-        "title": "Maths tutoring & admissions consultancy",
-        "text": "GCSE, A-Level, IB and SAT maths, and help with admissions. 5,000 hours of tutoring since 2014.",
-        "link": "#journey",
+        "title": "Maths tutoring and admissions",
+        "text": "GCSE, A-Level, IB and SAT maths, and guidance on university admissions. More than 5,000 hours of teaching since 2014.",
+        "link": "/story/",
         "linkLabel": "How it started"
       }
     ]
   },
-  "work": {
-    "heading": "Five problems, and how I solved them.",
-    "intro": "Each one shows the problem, what I did and the result. Full specifications are available on request."
+  "story": {
+    "label": "My story",
+    "heading": "Why I started LessonWise.",
+    "paragraphs": [
+      "I trained as a mechanical engineer and spent four years in Germany designing drilling systems at Herrenknecht. I learned a great deal and I worked very hard, but it was for something I did not really believe in. So I left and did something I had dreamed of since I was young, inspired by my father's travels through Asia and by friends who had travelled across South America: I went around the world, on my own.",
+      "Travelling gave me time to think about what should come next, and for once I chose passion. I came to London to study popular music performance as a guitarist. To make ends meet, I remembered a short course I had once taught back home in Venezuela, preparing students for the entrance exams to the country's best universities. I had connected easily with young people and it had felt right. So I put my profile up as a maths tutor.",
+      "One of my first clients was a family I went on to support for years, from when their son was eleven until he left to study at a university in the United States. Many more families followed, and I went on to teach for some of the most respected tutoring agencies in the country.",
+      "That is where I saw how powerful good tutoring is. Children became happier and more confident. Parents felt reassured and made better decisions about their children's education. Grades went up and students got into better universities, which changed what their futures could look like. I became convinced that this should be available to far more young people than the few families who could afford a private tutor.",
+      "In 2019 I looked for a way to teach groups of students online, and found nothing that worked. Online group tutoring meant a video call in one place, payments in another, invoices, emails and WhatsApp somewhere else, and lesson notes scattered everywhere. I also knew another problem first-hand: as a tutor, I was sometimes paid two months after teaching a lesson.",
+      "So I set out to build one platform for all of it. A classroom that could hold more than a hundred students. Payments that ran themselves, with tutors paid within 72 hours. Messaging, homework and tests in one place, and a way for students to find each other and form their own groups. The aim was to bring tutoring to many more students at once, and to give tutors the tools to grow their own businesses.",
+      "One of the parents I worked with believed in the idea and joined me as a partner. I spent much of the pandemic writing the product requirements, about 200 pages of them, and we spent a year and a half building the platform. That was the beginning of LessonWise."
+    ]
   },
   "journey": {
-    "label": "About me",
-    "heading": "Engineer, tutor, founder.",
-    "intro": "I trained as a mechanical engineer, tutored maths for more than a decade, and ran a company on my own for seven years: the idea, the launch, three pivots, fundraising, growth and handover.",
-    "about": [
-      {
-        "value": "£500k",
-        "label": "peak annual revenue"
-      },
-      {
-        "value": "18",
-        "label": "peak team, across three countries"
-      }
-    ],
+    "label": "The seven years",
+    "heading": "From an idea on paper to handover.",
+    "intro": "I ran LessonWise as its only founder for seven years. These are the turning points.",
     "caption": "Each bend is a decision to change course.",
     "items": [
       {
         "when": "2009 – 2013 · Germany",
         "kind": "plain",
         "title": "Mechanical engineer at Herrenknecht AG",
-        "text": "Designed drilling systems and machine elements. Delivered client projects to specification, all in German."
+        "text": "I designed drilling systems and delivered client projects to specification, working entirely in German."
       },
       {
         "when": "2014 · London",
         "kind": "plain",
-        "title": "A second degree, in music",
-        "text": "Moved to London to study music, something I had always wanted to do. Began tutoring maths alongside it: 5,000 hours since."
+        "title": "Around the world, then a degree in music",
+        "text": "I travelled around the world on my own, then came to London to study music. I began tutoring maths alongside my degree and found my vocation. I have taught more than 5,000 hours since."
       },
       {
         "when": "2019 – 2021 · Founding",
         "kind": "plain",
-        "title": "LessonWise: a platform for tutors to teach groups online",
-        "text": "Wrote a 200-page product spec, ran a tender and led an offshore team to launch. About 200 tutors from several countries joined within months."
+        "title": "LessonWise: one platform for teaching groups online",
+        "text": "I wrote the product specification, chose a development partner through a tender and led the build through to launch. About 200 tutors from several countries joined within months."
       },
       {
         "when": "Late 2021 – 2022 · Pivot 1",
         "kind": "pivot",
         "n": "1",
         "title": "Tutors did not want to build their own audience",
-        "text": "So we found the students for them. Ads for free masterclasses brought in more than 5,000 students from April to July 2022. That spring we raised our first round from angel investors."
+        "text": "So we found the students for them. Advertising free masterclasses brought in more than 5,000 students between April and July 2022, and that spring we raised our first round from angel investors."
       },
       {
         "when": "2023 · Pivot 2",
         "kind": "pivot",
         "n": "2",
         "title": "One-to-one first",
-        "text": "Without a known brand, group courses needed too much capital to grow. I narrowed the offer to one-to-one tuition, to build a base of families who trusted us."
+        "text": "Without a known brand, group courses needed too much capital to grow. I narrowed our offer to one-to-one tuition, to build a base of families who trusted us."
       },
       {
         "when": "2024 · Rebuilding",
         "kind": "plain",
         "title": "Back to a team of one, then up again",
-        "text": "Ran the company alone for months: teaching, selling and keeping investors informed. Found an acquisition channel that worked and hired a sales team. The next year was our peak growth."
+        "text": "For several months I ran the company on my own: teaching, selling and keeping our investors informed. I found a way of reaching families that worked and hired a sales team, and the following year was our strongest period of growth."
       },
       {
         "when": "2025 · Pivot 3",
         "kind": "pivot",
         "n": "3",
         "title": "BrightPath: managed tutoring with AI in every lesson",
-        "text": "Short-term exam customers did not stay. Our best customers wanted a trusted partner to manage their child's learning. AI made that possible: it analyses every lesson, and a tutor signs off every report."
+        "text": "Families who came to us only for exams did not stay. Our best families wanted a partner they could trust to manage their child's learning. AI made that possible: it analyses every lesson, and a tutor signs off every report before a parent sees it."
       },
       {
         "when": "2026 · Shipped and handed over",
         "kind": "end",
         "title": "BrightPath live with paying families",
-        "text": "I moved our tutors onto BrightPath myself, and families got monthly evidence of progress, confirmed by their tutor. In September 2026 I handed the company to a new leadership team. It continues today as Alucea."
+        "text": "I moved our tutors onto BrightPath myself, and families began to receive monthly evidence of progress, confirmed by their tutor. In September 2026 I handed the company to a new leadership team. It continues today as Alucea."
       }
     ]
   },
+  "leadership": {
+    "label": "How I lead",
+    "heading": "Leading a company on my own.",
+    "intro": "For most of seven years I was the company's only founder. I raised the money, set the direction, sold, ran operations and led the product, and at our peak I led a team of 18 across three countries.",
+    "facts": [
+      { "value": "18", "label": "people at our peak" },
+      { "value": "3", "label": "countries" },
+      { "value": "£500k", "label": "peak annual revenue" }
+    ],
+    "items": [
+      {
+        "title": "A clear rhythm every week",
+        "text": "Every Monday the whole team met for an hour or two to agree what mattered that week, and at the end of the week we checked how far we had come. At the start of each month I set out what we were aiming for that month, how it fed into the year, and where the company was heading."
+      },
+      {
+        "title": "Targets everyone owned",
+        "text": "In a start-up, priorities change quickly, so I kept one thing fixed: a clear revenue target that everyone could see in one shared place. It meant the sales, operations and support teams were all pulling in the same direction, and everyone knew what their work was for."
+      },
+      {
+        "title": "Engineering in short, visible steps",
+        "text": "I ran our engineering teams in two-week sprints, with short stand-ups three times a week. At the end of each sprint the team showed me working software. I reviewed every release myself and asked for changes before anything went live."
+      },
+      {
+        "title": "Doing the job before handing it over",
+        "text": "I sold to families myself for more than two years before I hired a sales team, so I could hand them a process I knew worked. I did the same with support, operations and hiring."
+      }
+    ],
+    "more": "I made mistakes as a leader too, and I learned the most from them.",
+    "moreLink": "/#lessons",
+    "moreLabel": "Read what I would do differently"
+  },
   "breadth": {
     "heading": "A founder does every job at least once.",
+    "intro": "Running a company on my own meant learning every part of it. These are the jobs I did.",
     "items": [
       {
         "title": "Product",
         "icon": "<path d=\"M4 4h12l4 4v12H4z\"/><path d=\"M8 12h8M8 16h5\"/>",
-        "points": [
-          "Wrote the full product requirements: user stories, acceptance criteria and data rules",
-          "Ran daily product reviews of the build against them"
-        ]
+        "points": ["Turned an idea into a detailed plan for the product, and checked every release against it."]
       },
       {
-        "title": "AI & automation",
+        "title": "AI",
         "icon": "<rect x=\"5\" y=\"7\" width=\"14\" height=\"11\" rx=\"2\"/><path d=\"M12 3v4M9 12h.01M15 12h.01M9 15h6\"/>",
-        "points": [
-          "Specified BrightPath's lesson pipeline: speaker-labelled transcripts, curriculum mapping and monthly reports drafted on Google Gemini models, each confirmed by a tutor",
-          "Set evaluation targets for invented content, agreement with human reviewers and response time"
-        ]
+        "points": ["Brought AI into every lesson, with a tutor checking every report before a parent saw it."]
       },
       {
-        "title": "Technical delivery",
+        "title": "Engineering",
         "icon": "<path d=\"M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12\"/>",
-        "points": [
-          "Managed engineering vendors across the UK, India and the Philippines",
-          "Commissioned a code audit of four codebases"
-        ]
+        "points": ["Led engineering teams in the UK, India and the Philippines, and tested their work myself."]
       },
       {
         "title": "Fundraising",
         "icon": "<path d=\"M4 18l5-5 4 3 7-8\"/><path d=\"M15 8h5v5\"/>",
-        "points": [
-          "Raised £1.6m in equity and debt, and reported to investors every month",
-          "Built the business plans and financial models for every stage, up to the 2026–2030 plan"
-        ]
+        "points": ["Raised £1.6m in equity and debt, and kept our investors informed every month."]
       },
       {
-        "title": "Team",
+        "title": "People",
         "icon": "<circle cx=\"9\" cy=\"8\" r=\"3\"/><circle cx=\"17\" cy=\"9\" r=\"2.5\"/><path d=\"M3 19c0-3 3-5 6-5s6 2 6 5M15 14c3 0 6 1.5 6 4.5\"/>",
-        "points": [
-          "Hired and led a peak team of 18 across three countries: sales, marketing, support and engineering",
-          "Ran HR myself: platforms, contracts, performance reviews and the handbook"
-        ]
+        "points": ["Hired and led a team of 18 across three countries, and ran contracts, reviews and HR myself."]
       },
       {
-        "title": "Finance & operations",
+        "title": "Finance",
         "icon": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M8 9h8M8 13h8M8 17h4\"/>",
-        "points": [
-          "Ran bookkeeping and financial reporting",
-          "Prepared and won two R&D tax credit claims"
-        ]
+        "points": ["Kept the books, prepared the financial reports and won two R&D tax credit claims."]
       },
       {
-        "title": "Safeguarding & data",
+        "title": "Safeguarding",
         "icon": "<path d=\"M12 3l7 3v6c0 4-3 7.5-7 9-4-1.5-7-5-7-9V6z\"/><path d=\"M9 12l2 2 4-4\"/>",
-        "points": [
-          "Built the safeguarding framework, and the access and GDPR rules for children's data",
-          "Identity and right-to-work checks for tutors"
-        ]
+        "points": ["Wrote the rules that kept children and their data safe, and vetted every tutor."]
       },
       {
         "title": "Partnerships",
         "icon": "<path d=\"M8 12l3 3 5-6\"/><circle cx=\"12\" cy=\"12\" r=\"9\"/>",
-        "points": [
-          "Free group tutoring for disadvantaged pupils in Ireland with the charity Teach One, Save One, on our platform at no cost",
-          "Sold lesson packs through an employee-benefits marketplace"
-        ]
+        "points": ["Gave free group tutoring to disadvantaged pupils in Ireland, with the charity Teach One, Save One."]
       },
       {
-        "title": "Marketing & growth",
+        "title": "Marketing",
         "icon": "<path d=\"M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z\"/><path d=\"M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12\"/>",
-        "points": [
-          "Ads to free masterclasses, one click from ad to course: 5,000+ students in four months",
-          "Used Google Analytics and Microsoft Clarity to find where visitors left, and fixed those pages first"
-        ]
+        "points": ["Brought in more than 5,000 students in four months with free masterclasses."]
       },
       {
-        "title": "Sales & CRM",
+        "title": "Sales",
         "icon": "<path d=\"M3 3v18h18\"/><path d=\"M7 15l4-4 3 3 5-6\"/>",
-        "points": [
-          "Ran sales myself for more than two years, then handed a tested process to the sales team I hired",
-          "Ran HubSpot from the start: pipelines, forms, email sequences, workflows and funnel reports"
-        ]
+        "points": ["Sold to families myself for more than two years, then trained the sales team I hired."]
+      }
+    ]
+  },
+  "how": {
+    "heading": "How I work.",
+    "intro": "Measured across six years of my own sent email, and shown in what I did with it.",
+    "stats": [
+      { "value": "26 min", "label": "my typical reply time" },
+      { "value": "63%", "label": "of replies sent within an hour" },
+      { "value": "16,500", "label": "emails I wrote" },
+      { "value": "744", "label": "organisations I dealt with" }
+    ],
+    "items": [
+      {
+        "title": "When a customer is let down, I act that evening.",
+        "text": "A browser update once broke the sound in our classroom in the middle of a lesson. I escalated it within minutes, refunded the families and paid the tutor myself, then scheduled a full upgrade for the Christmas break, when lessons were quiet."
+      },
+      {
+        "title": "I test things myself.",
+        "text": "On the day of a demo I spent an hour testing a new whiteboard, sent the team notes with a screen recording, and set the release date around when tutors could be trained. When some payments failed to unlock a student's place, I had the whole team test the checkout on desktop and mobile within four days."
+      },
+      {
+        "title": "I treat a no as information.",
+        "text": "When Innovate UK turned down our grant application, I went through the assessors' feedback, found the gap and resubmitted. When Google for Startups first declined our cloud credits application, I sent them the evidence they needed, and a week later we were accepted, with $25,000 of credits."
+      },
+      {
+        "title": "I choose customers deliberately.",
+        "text": "I wrote down who our ideal family was and asked the team not to sign up families who were a poor fit for us. They needed more support than we could give, and they tended to leave quickly."
+      }
+    ]
+  },
+  "work": {
+    "heading": "Three pieces of work.",
+    "intro": "A short look at three projects I led, each with the problem, what I did and the result. There is much more to each of them, and I am happy to walk you through it in person."
+  },
+  "now": {
+    "heading": "What I am building now.",
+    "intro": "Since leaving LessonWise I have kept building. These are AI tools I designed and use every day.",
+    "items": [
+      {
+        "title": "Post-lesson workflow",
+        "text": "After each lesson, the transcript becomes a summary, a filed record, an update to the student's progress tracker and a draft email to the parents, with no manual steps.",
+        "tools": "Google Apps Script · Claude API · Google Meet",
+        "status": "In daily use",
+        "link": "https://github.com/Manfred-Olbrich-Founder/post-lesson-workflow",
+        "linkLabel": "See the code on GitHub"
+      },
+      {
+        "title": "Voice-note agent",
+        "text": "I speak a thought into my phone, and it files the note and creates dated tasks in my task manager.",
+        "tools": "Claude API · Gemini API · ClickUp · Claude Code",
+        "status": "In daily use",
+        "link": "https://github.com/Manfred-Olbrich-Founder/voice-note-agent",
+        "linkLabel": "See the code on GitHub"
+      },
+      {
+        "title": "This website",
+        "text": "I designed and built this site myself with Claude Code, from the first sketch to putting it online.",
+        "tools": "Astro · Claude Code · Cloudflare Workers",
+        "status": "Live"
       }
     ]
   },
@@ -216,132 +302,42 @@
       {
         "title": "Platforms I led",
         "note": "Specified, managed and tested by me. Built by my engineering teams.",
-        "items": [
-          "Angular",
-          "React",
-          "Node.js",
-          "Python",
-          "MongoDB",
-          "AWS",
-          "Google Cloud",
-          "BigBlueButton",
-          "WebRTC",
-          "Zoom Video SDK"
-        ]
+        "items": ["Angular", "React", "Node.js", "Python", "MongoDB", "AWS", "Google Cloud", "BigBlueButton", "WebRTC", "Zoom Video SDK"]
       },
       {
-        "title": "Hands-on, in daily use",
-        "note": "Tools I build and run myself.",
-        "items": [
-          "Claude API",
-          "Gemini API",
-          "Google AI Studio",
-          "Google Apps Script",
-          "Claude Code",
-          "HubSpot",
-          "Stripe",
-          "WhatsApp Business API",
-          "Zapier",
-          "Make",
-          "n8n"
-        ]
-      }
-    ]
-  },
-  "how": {
-    "heading": "How I work.",
-    "intro": "Measured across six years of my own sent email, and shown in what I did with it.",
-    "stats": [
-      {
-        "value": "26 min",
-        "label": "my typical reply time"
-      },
-      {
-        "value": "63%",
-        "label": "of replies sent within an hour"
-      },
-      {
-        "value": "16,500",
-        "label": "emails I wrote"
-      },
-      {
-        "value": "744",
-        "label": "organisations I dealt with"
-      }
-    ],
-    "items": [
-      {
-        "title": "When a customer is hurt, I act that evening.",
-        "text": "A browser update once broke the audio in our classroom mid-lesson. I escalated within minutes, refunded the families and paid the tutor myself, then moved a full upgrade into the Christmas break, when lessons were quiet."
-      },
-      {
-        "title": "I test it myself.",
-        "text": "I tested the new whiteboard for an hour on the day of the demo, sent notes with a screen recording, and set the release date by when tutors needed training. When some payments did not unlock a student's enrolment, I had the whole team test the Google Pay checkout on desktop and mobile within four days."
-      },
-      {
-        "title": "I treat a no as data.",
-        "text": "Innovate UK turned us down. I went through the assessors' feedback, found the gap and resubmitted. When Google for Startups first declined our cloud credits application, I sent them the evidence they needed. A week later we were accepted, with $25,000 of credits."
-      },
-      {
-        "title": "I choose customers deliberately.",
-        "text": "I wrote down who our ideal family was and told the team not to sign up families who were a poor fit. They took too much support time and left quickly."
-      }
-    ]
-  },
-  "now": {
-    "heading": "I still build with my own hands.",
-    "intro": "I write, test and run these myself.",
-    "items": [
-      {
-        "title": "Post-lesson workflow",
-        "text": "A lesson transcript becomes a summary, a filed record, a tracker update and a draft email to parents, with no manual steps.",
-        "tools": "Google Apps Script · Claude API · Google Meet",
-        "status": "In daily use",
-        "link": "https://github.com/Manfred-Olbrich-Founder/post-lesson-workflow",
-        "linkLabel": "See the code on GitHub"
-      },
-      {
-        "title": "Voice-note agent",
-        "text": "I speak a thought; it files the note and creates dated tasks in my task manager.",
-        "tools": "Claude API · Gemini API · ClickUp · Claude Code",
-        "status": "In daily use",
-        "link": "https://github.com/Manfred-Olbrich-Founder/voice-note-agent",
-        "linkLabel": "See the code on GitHub"
-      },
-      {
-        "title": "This website",
-        "text": "Designed and built by me with Claude Code, from first sketch to deployment.",
-        "tools": "Astro · Claude Code · Cloudflare Workers",
-        "status": "Live"
+        "title": "Tools I use myself",
+        "note": "Tools I build with and run day to day.",
+        "items": ["Claude API", "Gemini API", "Google AI Studio", "Google Apps Script", "Claude Code", "HubSpot", "Stripe", "WhatsApp Business API", "Zapier", "Make", "n8n"]
       }
     ]
   },
   "lessons": {
     "heading": "Six things I would tell my 2019 self.",
+    "intro": "Seven years of running a company taught me more through my mistakes than through my successes. This is what I would do differently.",
     "items": [
       {
+        "title": "Rest is part of the job.",
+        "text": "For seven years I gave the company absolute priority. For many of those years I did not pay myself a salary, I worked every Sunday, and everything else in my life came second, including my wife. I believed that was the price of success. It left me always on edge and unable to switch off, even on holiday, and in the end I burned out. I now know that rest is when ideas form, when you learn and when you become a better leader. I would never lead that way again."
+      },
+      {
+        "title": "Lead with clarity, not pressure.",
+        "text": "In a start-up the company can fail if the targets are missed, and I let my team feel that pressure every day. Fear drives people for a while, but it does not build a team. A leader's job is to make the goal, the plan and each person's part in it clear, to give people what they need to do their work, and to hold them to it fairly."
+      },
+      {
+        "title": "Hire slowly, and never under pressure.",
+        "text": "As a first-time founder under pressure to grow, I hired too fast, after a couple of short interviews and on instinct. I hired some excellent people, but not always. Today I would take my time: several rounds that test the real skills for the job, proper references, regular reviews in the first months, and only then my instinct."
+      },
+      {
+        "title": "Bad news should travel fast.",
+        "text": "My instinct was to fix a problem before I raised it. I learned that problems need to be put on the table straight away and faced head on, while they are still small and everyone can help to solve them."
+      },
+      {
         "title": "Ship the simple version first.",
-        "text": "I would go to market sooner with less, and let customers tell me what to add."
+        "text": "I spent too much time and money building a complete platform before we had the customers to justify it. You do not need the ultimate technology to test an idea. I would go to market sooner with something much lighter, and let customers tell me what to add."
       },
       {
-        "title": "Hire slowly, and never out of pressure.",
-        "text": "Hire for a need you can already see, and never without a detailed reference."
-      },
-      {
-        "title": "Say the hard thing early.",
-        "text": "A problem raised early is small. Raised late, it is expensive."
-      },
-      {
-        "title": "Write everything down.",
-        "text": "A record of decisions, every week and every month, keeps you honest when things get hard."
-      },
-      {
-        "title": "No company is worth your health.",
-        "text": "Rest, and knowing when to change course, are part of the job."
-      },
-      {
-        "title": "Hard decisions are part of the job.",
-        "text": "Make them on the facts, by the book and face to face."
+        "title": "Keep people close who will push back.",
+        "text": "An outside team will usually build what you ask for. What I needed was someone in the company who would tell me when an idea was wrong or too expensive. Every founder needs people around them who will say no."
       }
     ]
   },
@@ -349,27 +345,15 @@
     "show": false,
     "heading": "What people say.",
     "items": [
-      {
-        "quote": "",
-        "name": "",
-        "role": "Parent"
-      },
-      {
-        "quote": "",
-        "name": "",
-        "role": "Investor"
-      },
-      {
-        "quote": "",
-        "name": "",
-        "role": "Tutor"
-      }
+      { "quote": "", "name": "", "role": "Parent" },
+      { "quote": "", "name": "", "role": "Investor" },
+      { "quote": "", "name": "", "role": "Tutor" }
     ]
   },
   "contact": {
-    "heading": "Talk to me.",
-    "text": "I am looking for a Forward Deployed Engineer or AI deployment role. London based, open to relocation. I work in English, German and Spanish.",
-    "fast": "I reply fast — typically within 26 minutes."
+    "heading": "Let's talk.",
+    "text": "I am open to my next opportunity. I am based in London, open to relocation, and I work in English, German and Spanish.",
+    "fast": "I reply fast, typically within 26 minutes."
   },
   "footer": {
     "tagline": "Education & Startup Advisor | Mathematics Tutor"

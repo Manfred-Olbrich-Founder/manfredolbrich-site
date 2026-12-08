@@ -1,11 +1,11 @@
 ---
-order: 4
-code: "CS-04"
+order: 3
+code: "CS-03"
 category: "Technical delivery"
 status: "Delivered on budget"
 visual: "rescue"
 title: "Rescuing a half-built platform in two months"
-summary: "How I took an unfinished product with no engineering team to a working platform, on a fixed budget, while customers waited and investors pressed hard for results."
+summary: "How I took an unfinished product with no engineering team to a working platform, on a fixed budget, while customers waited."
 card:
   problem: "Spring 2026: the new platform was unfinished. It leaned too heavily on AI coding tools, so the code had flaws behind a polished screen, a problem many start-ups now share. The classroom software was unreliable, and customers were waiting."
   action: "Secured the cloud infrastructure and Google for Startups cloud credits, brought in a new engineering partner, wrote the scope and tested every release myself. In parallel I led the move of live classrooms from BigBlueButton to the Zoom Video SDK, with the cost model, and evaluated transcription providers."
@@ -45,7 +45,7 @@ steps:
     - title: "Show it working"
       text: "Demonstrated the finished platform live to the company's investors."
 decisions:
-  heading: "Four calls I made, and why."
+  heading: "Three calls I made, and why."
   items:
     - title: "Foundations before features"
       text: "Before a line of new code, I made sure the company owned and could reach everything the product ran on. A new team cannot build on ground you do not control."
@@ -53,8 +53,6 @@ decisions:
       text: "I agreed the full list of work and the cost up front. When the sprint ran about two weeks over, the extra time cost nothing."
     - title: "Take the classroom off the critical path"
       text: "About one lesson in five was hit by audio problems or crashes, and the unreliable classroom could have swallowed the whole sprint. I moved lessons to standard video links as a stopgap, and ran the move from BigBlueButton to the Zoom Video SDK as its own piece of work, with a cost model per lesson. Before choosing Zoom, I also checked with Google's team whether the Google Meet API could do the job. After three years of extending BigBlueButton, I knew exactly where its limits were."
-    - title: "Buy reliability, build the difference"
-      text: "Video and transcription are solved problems. I compared providers on cost and quality and bought them in, so engineering time went on what made the product different: the analysis of each lesson."
 result:
   heading: "Working software, on budget."
   items:
